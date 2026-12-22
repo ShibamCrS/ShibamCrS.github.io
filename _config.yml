@@ -172,6 +172,7 @@ exclude:
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
+  - Makefile
   - log
   - node_modules
   - package.json*
