@@ -15,7 +15,7 @@ redirect_from:
   - Thesis: [Mathematical Techniques in Symmetric-Key Cryptanalysis](https://haifa.alma.exlibrisgroup.com/discovery/delivery/972HAI_MAIN:HAU/12347270280002791?lang=en)
 
 ## Research Interests
-My research focuses on the design and cryptanalysis of symmetric-key cryptographic primitives and related areas. I am also interested in the security analysis of cryptographic implementations and the practical aspects of cryptanalysis.
+My research focuses on the design and cryptanalysis of cryptographic algorithms and related areas. I am also interested in the security analysis of cryptographic implementations and the practical aspects of cryptanalysis.
 
 ## Education
 - Prior to my PhD, I did two masters from India
