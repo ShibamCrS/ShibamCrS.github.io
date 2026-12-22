@@ -11,7 +11,7 @@ redirect_from:
 
 ![Overview Of Cryptanalysis](/images/cryptanalysis.png){: width="512px"}
 
-- I am a **Postdoctoral Researcher** in the [COSMIQ](https://www.rocq.inria.fr/secret/index-en.html) team at the French National Institute for Research in Digital Science and Technology ([INRIA, Paris](https://www.inria.fr/en)), working with [Léo Perrin](https://who.paris.inria.fr/Leo.Perrin/). I have completed my **PhD** thesis in the [Department of Computer Science](https://cs.hevra.haifa.ac.il/index.php/en/) at the [University of Haifa](https://www.haifa.ac.il/?lang=en), under the supervision of [Prof. Orr Dunkelman](https://www.cs.haifa.ac.il/~orrd/)
+- I am currently working as an Assistant Professor at the [Department of Computer Science and Engineering](https://cse.iith.ac.in/), [IIT Hyderabad](https://www.iith.ac.in/). Previously, I was a **Postdoctoral Researcher** in the [COSMIQ](https://www.rocq.inria.fr/secret/index-en.html) team at the French National Institute for Research in Digital Science and Technology ([INRIA, Paris](https://www.inria.fr/en)), working with [Léo Perrin](https://who.paris.inria.fr/Leo.Perrin/). I have completed my **PhD** thesis in the [Department of Computer Science](https://cs.hevra.haifa.ac.il/index.php/en/) at the [University of Haifa](https://www.haifa.ac.il/?lang=en), under the supervision of [Prof. Orr Dunkelman](https://www.cs.haifa.ac.il/~orrd/)
   - Thesis: [Mathematical Techniques in Symmetric-Key Cryptanalysis](https://haifa.alma.exlibrisgroup.com/discovery/delivery/972HAI_MAIN:HAU/12347270280002791?lang=en)
 
 ## Research Interests
@@ -30,6 +30,7 @@ My research focuses on the design and cryptanalysis of symmetric-key cryptograph
 - **Member of the Editorial Board** of the [IACR Transactions on Symmetric Cryptology (ToSC)](https://tosc.iacr.org/index.php/ToSC/Board) for the years **2026–2027**.
 
 - **Program Committee Member (Conferences):**
+  - [EUROCRYPT](https://eurocrypt.iacr.org/) 2027
   - [Information Security Conference (ISC)](https://isc25.skku.edu/committee/) 2025
   - [Lightweight Cryptography for Security and Privacy (LightSEC)](https://www.encrypt-on.com/activities/conferences/lightsec-2025/conference-organization/) 2026, 2025
 
