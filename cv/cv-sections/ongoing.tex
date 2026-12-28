@@ -1,0 +1,83 @@
+%-------------------------------------------------------------------------------
+%	SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Ongoing Projects}
+
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+
+%---------------------------------------------------------
+  \cventry
+    {Practical Attacks} % Role
+    {Security Analysis of Arm's Pointer Authentication Code (PAC) } % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+      {
+        \item This project focuses on the Qarma cipher, utilized in the Arm A-profile and M-profile architectures as a Pointer Authentication Code to mitigate Return-Oriented Programming (ROP) exploits. 
+        \item We are attempting to attack this system using differential cryptanalysis of the Qarma cipher.
+        \item We are preparing an SAT-solver-based automatic tool to search differential properties of Qarma.
+}
+      \end{cvitems}
+    }
+
+ \cventry
+    {Tools In Cryptanalysis} % Role
+    {Automatic Tool for Verifying Differential Characteristics} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item This project involves developing a tool using publicly available $\#\textsf{SAT}$ solvers that thoroughly verifies differential characteristics.
+        \item The tool calculates the expected probability of differential characteristics while considering the cipher's key schedule, estimates the size of the key space for which the characteristic permits valid pairs, and deduces conditions for these keys.
+        \item This project is nearing completion, and the paper is under submission to FSE.
+}
+      \end{cvitems}
+    }
+
+
+
+\cventry
+    {Primitive Design} % Role
+    {White-Box Secure Cipher} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item Proposed Even-Mansour variants of white-box secure ciphers with space-hardness and longevity in specific adversarial environments.
+}
+      \end{cvitems}
+    }
+
+\cventry
+    {Primitive Design} % Role
+    {Embedded Code Encryption} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item We aim to propose a low-latency block cipher intended to support external memory encryption.
+}
+      \end{cvitems}
+    }
+%   \cventry
+%     {Quantum Cryptanalysis} % Role
+%     {Enhanced Quantum Security of the Even-Mansour Scheme} % Event
+%     {} % Location
+%     {} % Date(s)
+%     {
+%       \begin{cvitems} % Description(s)
+%         \item {we are examining the security of Even-Mansour schemes in the Q1 and Q2 models.
+%         \item We specifically focus on the key schedule that alternates between two keys, which is utilized in instances of multiple block ciphers.
+% }
+%       \end{cvitems}
+%     }
+\end{cventries}

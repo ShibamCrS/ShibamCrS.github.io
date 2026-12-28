@@ -1,0 +1,236 @@
+\documentclass[11pt, a4paper]{awesome-cv} % A4 paper size by default, use 'letterpaper' for US letter
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+% Add these for better formatting
+\usepackage{microtype}  % Better typography
+\usepackage{booktabs}   % Better tables if needed
+% For Citation
+\usepackage{natbib}
+%\usepackage{apacite}
+\geometry{left=2cm, top=1.5cm, right=2cm, bottom=2cm, footskip=.5cm} % Configure page margins with geometry
+\usepackage{bibentry}
+\bibliographystyle{unsrt}
+
+\usepackage{xkeyval}
+\makeatletter
+\define@key{Gin}{align}[]{}
+\makeatother
+
+\usepackage{hanging}
+\newcommand\publication[1]{%
+    \smallskip\par\hangpara{1.5em}{1}\bibentry{#1}\smallskip
+}
+% Replace manual spacing with consistent commands
+\newcommand{\sectionspace}{\vspace{0.3cm}}
+
+\usepackage{hyperref}
+
+% Better hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=awesome,
+    urlcolor=awesome,
+    citecolor=awesome,
+    pdfauthor={Shibam Ghosh},
+    pdftitle={Shibam Ghosh - CV},
+    pdfsubject={Curriculum Vitae},
+    pdfkeywords={cryptography, research, symmetric-key, cryptanalysis}
+}
+\fontdir[fonts/] % Specify the location of the included fonts
+
+% Color for highlights
+\colorlet{awesome}{awesome-red} 
+%\colorlet{awesome}{awesome-nephritis} 
+%\colorlet{awesome}{awesome-skyblue} 
+% Default colors include: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight
+%\definecolor{awesome}{HTML}{CA63A8} % Uncomment if you would like to specify your own color
+
+% Colors for text - uncomment and modify
+%\definecolor{darktext}{HTML}{414141}
+%\definecolor{text}{HTML}{414141}
+%\definecolor{graytext}{HTML}{414141}
+%\definecolor{lighttext}{HTML}{414141}
+
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad} % If you would like to change the social information separator from a pipe (|) to something else
+
+%----------------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%	Comment any of the lines below if they are not required
+%----------------------------------------------------------------------------------------
+
+\name{Shibam}{GHOSH}
+\address{Room B316, 48 Rue Barrault, 75013 Paris}
+% \mobile{+972587858750}
+
+% \email{shibam.math@gmail.com}
+\email{shibam.ghosh@inria.fr}
+%\homepage{sites.google.com/view/shibamcrs}
+\homepage{shibamcrs.github.io}
+%\github{posquit0}
+%\linkedin{posquit0}
+%\skype{skypeid}
+%\stackoverflow{SOid}{SOname}
+%\twitter{@twit}
+%\linkedin{linkedin name}
+%\reddit{reddit account}
+%\xing{xing name}
+%\extrainfo{test} % Other text you want to include on this line
+
+\position{ Postdoctoral Researcher, INRIA, Paris, France} % Your expertise/fields
+%\quote{``Make the change that you want to see in the world."} % A quote or statement
+
+\makecvfooter{\today}{Shibam GHOSH~~~·~~~List of Publications}{\thepage} % Specify the letter footer with 3 arguments: (<left>, <center>, <right>), leave any of these blank if they are not needed
+
+%----------------------------------------------------------------------------------
+% Journals
+\newcommand{\qone}{\textcolor{green!70!black}{Q1}}
+\newcommand{\qtwo}{\textcolor{orange!85!black}{Q2}}
+\newcommand{\qthree}{\textcolor{orange!60!black}{Q3}}
+\newcommand{\qfour}{\textcolor{red!80!black}{Q4}}
+
+% Conferences
+\newcommand{\confas}{\textcolor{purple!80!black}{A*}}
+\newcommand{\confa}{\textcolor{red!70!black}{A}}
+\newcommand{\confb}{\textcolor{blue!70!black}{B}}
+\newcommand{\confc}{\textcolor{gray!70!black}{C}}
+
+\begin{document}
+\nobibliography{../myPublications.bib}
+%\bibliographystyle{apacite}
+
+\makecvheader % Print the header
+
+% \cvsection{Publication Policy in Cryptography Research}
+
+% Before presenting my list of publications, I would like to provide some context regarding publication practices in cryptography research and outline the criteria I have used for ranking journals and conferences.
+% \begin{itemize}
+%     \item In cryptography, unlike many other academic disciplines, the most prestigious and competitive publications appear in top conferences rather than journals.
+%     \item The three flagship conferences in the field are {\bf Crypto, Eurocrypt, and Asiacrypt}, each covering all major branches of cryptography --- including symmetric cryptography, public-key cryptography, post-quantum cryptography, and related areas.
+%     \item Two specialized leading conferences follow in prominence:
+%     \begin{itemize}
+%         \item {\bf FSE (Fast Software Encryption)}: The top venue focused on symmetric cryptography.
+%         \item {\bf CHES (Cryptographic Hardware and Embedded Systems)}: The foremost conference dedicated to the hardware and software security of cryptographic implementations.
+%     \end{itemize}
+%     \item Both FSE and CHES have recently adopted a hybrid journal/conference format, with publications appearing in:
+%     \begin{itemize}
+%         \item {\bf ToSC (Transactions on Symmetric Cryptology)} for FSE
+%         \item {\bf TCHES (Transactions on Cryptographic Hardware and Embedded Systems)} for CHES
+%     \end{itemize}
+% \item All five conferences are organized by the International Association for Cryptologic Research (IACR), \url{https://www.iacr.org/}.
+% \item In cryptographic research, it is customary to list authors {\bf alphabetically}, with rare exceptions, and this convention has been followed in my publications as well. Notably, Indian researchers sometimes follow a different convention for author order.
+% \item Journal rankings (\qone --- \qfour) are determined according to the {\bf SJR} (Scimago Journal Rank, \url{https://www.scimagojr.com/}), while conference rankings (\confas --- \confc, or national conferences) are based on the {\bf CORE} (\url{https://www.core.edu.au/conference-portal}) ratings, as ranked in the year of publication. 
+% \end{itemize}
+
+\cvsection{Publications}
+
+\cvsubsection{Journal Articles}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, series=pubs]
+  \item \publication{DBLP:journals/tosc/DattaDGLN25},
+   \url{https://doi.org/10.46586/tosc.v2025.i3.183-229}
+\item \publication{Kundu_Ghosh_Aikata_Saha_2025}, \url{https://doi.org/10.46586/tches.v2025.i3.614-643}
+    \item \publication{DBLP:journals/tosc/AvanziDG25}, \url{https://doi.org/10.46586/tosc.v2025.i1.380-419}
+    \item \publication{DBLP:journals/tosc/NagelerGJE25}, \url{https://doi.org/10.46586/tosc.v2025.i1.471-514}
+    \item \publication{DBLP:journals/dcc/SuryawanshiGSR25}, \url{https://doi.org/10.1007/s10623-024-01502-x}
+    \item \publication{DBLP:journals/tosc/AvanziBDEGNR23}, \url{https://doi.org/10.46586/tosc.v2023.i3.25-73}
+    \item \publication{DBLP:journals/tosc/DunkelmanGL23a}
+ , \url{ https://doi.org/10.46586/tosc.v2023.i2.176-188}
+    \item \publication{DBLP:journals/tosc/DunkelmanGL23}, \url{https://doi.org/10.46586/tosc.v2023.i1.41-66}
+\end{enumerate}
+\cvsubsection{Conference Papers}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+    \item \publication{EWEMrL}, \url{https://doi.org/10.62056/ak2i5wol7}
+    \item \publication{DBLP:conf/eurocrypt/BelkheyarDGLMPRSSAV25}, \url{https://doi.org/10.1007/978-3-031-91107-1_8}
+    \item \publication{DBLP:conf/eurocrypt/DunkelmanGKLMM24}, \url{https://doi.org/10.1007/978-3-031-58716-0_5}
+    \item \publication{DBLP:conf/isw/AnandGIS24}, \url{https://doi.org/10.1007/978-3-031-75757-0_5}
+    \item \publication{DBLP:conf/indocrypt/GhoshKRS24}, \url{https://doi.org/10.1007/978-3-031-80311-6\_7}
+    \item \publication{DBLP:conf/acns/KunduGSR23}, \url{https://doi.org/10.1007/978-3-031-33488-7_4}
+    \item \publication{DBLP:conf/indocrypt/DunkelmanGL22}, \url{https://doi.org/10.1007/978-3-031-22912-1_16}
+    \item \publication{DBLP:conf/indocrypt/DattaDG22}, \url{https://doi.org/10.1007/978-3-031-22912-1_7}
+    \item \publication{DBLP:conf/latincrypt/GhoshD21}, \url{https://doi.org/10.1007/978-3-030-88238-9_13}
+    \item \publication{BFA2021} (available online \url{https://boolean.w.uib.no/files/2021/08/BFA_2021_abstract_16.pdf})
+\end{enumerate}
+\cvsubsection{ePrint Archive}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+    \item \publication{cryptoeprint:2025/1918}
+    \item \publication{cryptoeprint:2025/1346}
+    \item \publication{cryptoeprint:2025/1227}
+    \item \publication{cryptoeprint:2024/2049}
+\end{enumerate}
+
+
+% \cvsection{Publications}
+% \cvsubsection{Journal Articles}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, series=pubs]
+%   \item \publication{DBLP:journals/tosc/DattaDGLN25}, 
+%    \url{https://doi.org/10.46586/tosc.v2025.i3.183-229}
+% \item \publication{Kundu_Ghosh_Aikata_Saha_2025}, \url{https://doi.org/10.46586/tches.v2025.i3.614-643}
+%     \item \publication{DBLP:journals/tosc/AvanziDG25}, \url{https://doi.org/10.46586/tosc.v2025.i1.380-419}
+%     \item \publication{DBLP:journals/tosc/NagelerGJE25}, \url{https://doi.org/10.46586/tosc.v2025.i1.471-514}
+%     \item \publication{DBLP:journals/dcc/SuryawanshiGSR25}, \url{https://doi.org/10.1007/s10623-024-01502-x}
+%     \item \publication{DBLP:journals/tosc/AvanziBDEGNR23}, \url{https://doi.org/10.46586/tosc.v2023.i3.25-73}
+%     \item \publication{DBLP:journals/tosc/DunkelmanGL23a} 
+%  , \url{ https://doi.org/10.46586/tosc.v2023.i2.176-188}
+%     \item \publication{DBLP:journals/tosc/DunkelmanGL23}, \url{https://doi.org/10.46586/tosc.v2023.i1.41-66} 
+% \end{enumerate}
+% \cvsubsection{Conference Papers}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{EWEMrL}, \url{https://doi.org/10.62056/ak2i5wol7}
+%     \item \publication{DBLP:conf/eurocrypt/BelkheyarDGLMPRSSAV25}, \url{https://doi.org/10.1007/978-3-031-91107-1_8}
+%     \item \publication{DBLP:conf/eurocrypt/DunkelmanGKLMM24}, \url{https://doi.org/10.1007/978-3-031-58716-0_5}
+%     \item \publication{DBLP:conf/isw/AnandGIS24}, \url{https://doi.org/10.1007/978-3-031-75757-0_5}
+%     \item \publication{DBLP:conf/indocrypt/GhoshKRS24}, \url{https://doi.org/10.1007/978-3-031-80311-6\_7}
+%     \item \publication{DBLP:conf/acns/KunduGSR23}, \url{https://doi.org/10.1007/978-3-031-33488-7_4} 
+%     \item \publication{DBLP:conf/indocrypt/DunkelmanGL22}, \url{https://doi.org/10.1007/978-3-031-22912-1_16}
+%     \item \publication{DBLP:conf/indocrypt/DattaDG22}, \url{https://doi.org/10.1007/978-3-031-22912-1_7}
+%     \item \publication{DBLP:conf/latincrypt/GhoshD21}, \url{https://doi.org/10.1007/978-3-030-88238-9_13}
+%     \item \publication{BFA2021} (available online \url{https://boolean.w.uib.no/files/2021/08/BFA_2021_abstract_16.pdf})
+% \end{enumerate}
+% \cvsubsection{ePrint Archive}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{cryptoeprint:2025/1918}
+%     \item \publication{cryptoeprint:2025/1346}
+%     \item \publication{cryptoeprint:2025/1227}
+%     \item \publication{cryptoeprint:2024/2049}
+% \end{enumerate}
+
+
+
+% \cvsection{Publications}
+
+% \cvsubsection{Journal Articles}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, series=pubs]
+%     \item \publication{DBLP:journals/tosc/DattaDGLN25}, 
+%    \url{https://doi.org/10.46586/tosc.v2025.i3.183-229} (SJR 2024 Ranking: \qtwo)
+%     \item \publication{Kundu_Ghosh_Aikata_Saha_2025}, \url{https://doi.org/10.46586/tches.v2025.i3.614-643} (SJR 2024 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/AvanziDG25}, \url{https://doi.org/10.46586/tosc.v2025.i1.380-419} (SJR 2024 Ranking: \qtwo)
+%     \item \publication{DBLP:journals/tosc/NagelerGJE25}, \url{https://doi.org/10.46586/tosc.v2025.i1.471-514} (SJR 2024 Ranking: \qtwo)
+%     \item \publication{DBLP:journals/dcc/SuryawanshiGSR25}, \url{https://doi.org/10.1007/s10623-024-01502-x} (SJR 2024 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/AvanziBDEGNR23}, \url{https://doi.org/10.46586/tosc.v2023.i3.25-73} (SJR 2023 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/DunkelmanGL23a} 
+%  , \url{ https://doi.org/10.46586/tosc.v2023.i2.176-188} (SJR 2023 Ranking: \qone)
+%     \item \bibentry{DBLP:journals/tosc/DunkelmanGL23}, \url{https://doi.org/10.46586/tosc.v2023.i1.41-66} (SJR 2023 Ranking: \qone) 
+% \end{enumerate}
+% \cvsubsection{Conference Papers}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{EWEMrL}, \url{https://doi.org/10.62056/ak2i5wol7}
+%     \item \publication{DBLP:conf/eurocrypt/BelkheyarDGLMPRSSAV25}, \url{https://doi.org/10.1007/978-3-031-91107-1_8} (CORE2023 Ranking: \confas)
+%     \item \publication{DBLP:conf/eurocrypt/DunkelmanGKLMM24}, \url{https://doi.org/10.1007/978-3-031-58716-0_5} (CORE2023 Ranking: \confas)
+%     \item \publication{DBLP:conf/isw/AnandGIS24}, \url{https://doi.org/10.1007/978-3-031-75757-0_5} (CORE2023 Ranking: \confc)
+%     \item \publication{DBLP:conf/indocrypt/GhoshKRS24}, \url{https://doi.org/10.1007/978-3-031-80311-6\_7} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/acns/KunduGSR23}, \url{ https://doi.org/10.1007/978-3-031-33488-7_4} (CORE2023 Ranking: \confb) 
+%     \item \publication{DBLP:conf/indocrypt/DunkelmanGL22}, \url{ https://doi.org/10.1007/978-3-031-22912-1_16} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/indocrypt/DattaDG22}, \url{ https://doi.org/10.1007/978-3-031-22912-1_7} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/latincrypt/GhoshD21}, \url{ https://doi.org/10.1007/978-3-030-88238-9_13}
+%     \item \publication{BFA2021} (available online \url{https://boolean.w.uib.no/files/2021/08/BFA_2021_abstract_16.pdf})
+% \end{enumerate}
+% \cvsubsection{ePrint Archive}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{cryptoeprint:2025/1918}
+%     \item \publication{cryptoeprint:2025/1346}
+%     \item \publication{cryptoeprint:2025/1227}
+%     \item \publication{cryptoeprint:2024/2049}
+% \end{enumerate}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}

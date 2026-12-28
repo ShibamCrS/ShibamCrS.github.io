@@ -3,6 +3,7 @@
 #   make install   install gems into vendor/bundle (first time, or after Gemfile changes)
 #   make serve     build and serve at http://localhost:4000 with auto-rebuild
 #   make build     one-off build into _site/
+#   make cv        rebuild the PDF CV from cv/cv.tex into files/cv.pdf
 #   make clean     remove generated files
 #
 # Override the port or host if needed:  make serve PORT=4001 HOST=0.0.0.0
@@ -16,10 +17,10 @@ HOST   ?= 127.0.0.1
 # Local-only overrides: empty url/baseurl so every link points at localhost.
 DEV_CONFIG := _config.yml,_config.dev.yml
 
-.PHONY: help install serve build clean check-bundle FORCE
+.PHONY: help install serve build clean check-bundle cv FORCE
 
 help:
-	@sed -n '3,9p' Makefile | sed 's/^# \{0,1\}//'
+	@sed -n '3,10p' Makefile | sed 's/^# \{0,1\}//'
 
 check-bundle:
 	@test -n "$(BUNDLE)" || { echo "bundler not found (try: sudo apt install ruby-bundler)"; exit 1; }
@@ -38,6 +39,12 @@ build: check-bundle _config.dev.yml
 
 _config.dev.yml: FORCE
 	@printf 'url: "http://$(HOST):$(PORT)"\nbaseurl: ""\n' > $@
+
+# The CV cites papers from markdown_generator/*.bib, so it stays in sync with
+# the Publications page.
+cv:
+	cd cv && latexmk -lualatex -interaction=nonstopmode -halt-on-error cv.tex
+	cp cv/cv.pdf files/cv.pdf
 
 clean:
 	rm -rf _site .jekyll-cache .jekyll-metadata .sass-cache _config.dev.yml

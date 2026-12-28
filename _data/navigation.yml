@@ -16,6 +16,9 @@ main:
 
   - title: "Teaching"
     url: /teaching/
+
+  - title: "CV"
+    url: /cv/
   # - title: "Google Scholar"
   #   url: https://scholar.google.com/citations?user=T8mYHjQAAAAJ&hl=en
 

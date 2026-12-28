@@ -1,0 +1,22 @@
+.PHONY: list_of_publications.pdf all clean clean-all
+
+all: list_of_publications.pdf
+
+list_of_publications.pdf: list_of_publications.tex
+	 latexmk list_of_publications.tex
+
+clean:
+	latexmk -c
+	$(RM) -f list_of_publications.aux
+	$(RM) -f list_of_publications.blg
+	$(RM) -f list_of_publications.lof
+	$(RM) -f list_of_publications.log
+	$(RM) -f list_of_publications.out
+	$(RM) -f list_of_publications.toc
+	$(RM) -f list_of_publications.fls
+
+clean-all: clean
+	$(RM) -f list_of_publications.bbl
+
+clean-purge: clean-all
+	latexmk -C

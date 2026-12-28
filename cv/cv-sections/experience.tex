@@ -1,0 +1,261 @@
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+
+\cvsection{Research Experience}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{cventries}
+
+%------------------------------------------------
+\cventry
+{PhD Student} % Job title
+{University of Haifa} % Organization
+{Haifa, Israel} % Location
+{Oct 2020 -- Currently} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://www.cs.haifa.ac.il/~orrd/}{Prof. Orr Dunkelman}
+\item Focus Area: Design and Analysis of Symmetric‑key Primitives
+\end{cvitems}
+}
+
+\cventry
+{Research Intern} % Job title
+{Institut national de recherche en sciences et technologies du numérique (INRIA)} % Organization
+{Paris, France} % Location
+{Jan -- July, 2020} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://www.rocq.inria.fr/secret/Anne.Canteaut/English/}{Anne Canteaut}, \href{https://who.paris.inria.fr/Leo.Perrin/}{L{\'e}o Perrin}
+\item {Master's Dissertation: On the QIC of quadratic APN functions (available online \href{https://hal.inria.fr/hal-03135737/}{here})}
+\end{cvitems}
+}
+\end{cventries}
+
+\cvsection{Education}
+
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+
+\begin{cventries}
+
+%------------------------------------------------
+\cventry
+{Master of Technology in Cryptology and Security} % Degree
+{R.C.Bose Centre for Cryptology and Security, Indian Statistical Institute} % Institution
+{Kolkata, India} % Location
+{2018 -- 2020} % Date(s)
+{ % Description(s) bullet points
+% \begin{cvitems}
+% \item {Awarded prize for achieving highest marks in all the semesters.}
+% \end{cvitems}
+}
+
+\cventry
+{Master of Science in Mathematics} % Degree
+{Department of Mathematics, Presidency University} % Institution
+{Kolkata, India} % Location
+{2015 -- 2017} % Date(s)
+{ 
+% \begin{cvitems}
+% \item{Rank 88 in National Eligibility Test, conducted by Council of Scientific and Industrial Research (CSIR), India}
+% \end{cvitems}
+}
+\vspace{-4mm}
+\begin{comment}
+\cventry
+{Bachelor of Science in Mathematics} % Degree
+{Department of Mathematics, Krishnagar Government College} % Institution
+{Krishnagar, India} % Location
+{2012 -- 2015} % Date(s)
+{ 
+\begin{cvitems}
+\end{cvitems}
+}
+
+\cventry
+{Higher Secondary Education} % Degree
+{Kabi Bijoylal H. S. Institute, West Bengal Council of Higher Secondary Education} % Institution
+{Krishnagar, India} % Location
+{2010 -- 2012} % Date(s)
+{ 
+\begin{cvitems}
+\end{cvitems}
+}
+
+\cventry
+{Secondary Education} % Degree
+{Rai Dogachia High School, West Bengal Board of Secondary Education} % Institution
+{Dogachia, India} % Location
+{2005 -- 2010} % Date(s)
+{ 
+\begin{cvitems}
+\end{cvitems}
+}
+\end{comment}
+\end{cventries}
+
+
+\cvsection{Research Interests}
+\vspace{2.5mm}
+\begin{cvitems}
+    \item {Cryptanalysis of Symmetric-key Primitives}
+    \item {Symmetric-key Primitive Design}
+    \item {Lightweight Cryptography}
+    \item {White-box Cryptography}
+    \item {Provable Security}
+\end{cvitems}
+\vspace{3mm}
+
+\cvsection{Recognition}
+\vspace{2.5mm}
+\begin{cvitems}
+\item Israeli Science Foundation Fellowship 2021
+\item University of Haifa Data Science Research Center Fellowship 2020
+\item Awarded departmental-topper prize at Indian Statistical Institute, Kolkata
+\item Rank 88 in National Eligibility Test, conducted by Council of Scientific and Industrial Research (CSIR), India
+\end{cvitems}
+\vspace{3mm}
+
+\graphicspath{{pics/}}
+\cvsection{Technical Skills}
+\vspace{2.5mm}
+
+\pointskill{\flag{C__.png}}{C, C++}{4}
+\pointskill{\flag{python.png}}{Python, SageMath}{4}
+% \pointskill{\flag{Go.png}}{Go}{3}
+\pointskill{\flag{qiskit.png}}{Qiskit}{4}
+\pointskill{\flag{git.png}}{Git}{4}
+
+
+
+
+
+%------------------------------------------------    
+
+
+\cvsection{Technical Projects}
+\begin{cventries}
+
+%---------------------------------------------------------
+  \cventry
+    {Practical Attacks} % Role
+    { Improved Attack on 6-Round AES } % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+      {
+        \item We developed a Fast Fourier Transform-based key-recovery attack on 6-round AES, fully implemented in C and verified on Amazon AWS servers. Part of this work was published at Eurocrypt 2024.
+        \item The source code is available in \href{https://github.com/ShibamCrS/Partial_Sums_Meet_FFT}{git} and published in IACR \href{https://artifacts.iacr.org/eurocrypt/2024/a7/}{artifact}.
+}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\begin{cventries}
+
+\cventry
+    {Practical Attacks} % Role
+    { Forgery Attacks on NIST Lightweight Crypto Finalist TinyJAMBU } % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+      {
+        \item We present a related-key forgery attack on the updated TinyJAMBU-v2 with 256/192-bit keys.  The attacks are fully implemented in C. Part of this work was published at FSE 2023.
+        \item The source code is available in \href{https://github.com/ShibamCrS/TinyAtttacksOnTinyJambu}{git}.
+}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\begin{cventries}
+
+\cventry
+    {Tools In Cryptanalysis} % Role
+    { Automatic Tools For Algebraic Attacks } % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+      {
+        \item I have prepared multiple automatic tools in Python for cryptanalysis NIST lightweight ciphers using MILP, SAT, and CP, available in \href{https://github.com/ShibamCrS/AutomaticSearchforBBDP}{git}
+}
+      \end{cvitems}
+    }
+\end{cventries}
+
+\cvsection{Ongoing Projects}
+
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+
+%---------------------------------------------------------
+  \cventry
+    {Practical Attacks} % Role
+    {Security Analysis of Arm's Pointer Authentication Code (PAC) } % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+      {
+        \item This project focuses on the Qarma cipher, utilized in the Arm A-profile and M-profile architectures as a Pointer Authentication Code to mitigate Return-Oriented Programming (ROP) exploits. 
+        \item We are attempting to attack this system using differential cryptanalysis of the Qarma cipher.
+        \item We are preparing an SAT-solver-based automatic tool to search differential properties of Qarma.
+}
+      \end{cvitems}
+    }
+
+ \cventry
+    {Tools In Cryptanalysis} % Role
+    {Automatic Tool for Verifying Differential Characteristics} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item This project involves developing a tool using publicly available $\#\textsf{SAT}$ solvers that thoroughly verifies differential characteristics.
+        \item The tool calculates the expected probability of differential characteristics while considering the cipher's key schedule, estimates the size of the key space for which the characteristic permits valid pairs, and deduces conditions for these keys.
+        \item This project is nearing completion, and the paper is under submission to FSE.
+}
+      \end{cvitems}
+    }
+
+
+
+\cventry
+    {Primitive Design} % Role
+    {White-Box Secure Cipher} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item Proposed Even-Mansour variants of white-box secure ciphers with space-hardness and longevity in specific adversarial environments.
+}
+      \end{cvitems}
+    }
+
+\cventry
+    {Primitive Design} % Role
+    {Embedded Code Encryption} % Event
+    {} % Location
+    {} % Date(s)
+    {
+      \begin{cvitems} % Description(s)
+{
+        \item We aim to propose a low-latency block cipher intended to support external memory encryption.
+}
+      \end{cvitems}
+    }
+\end{cventries}

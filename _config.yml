@@ -25,7 +25,7 @@ author:
   name             : "Shibam Ghosh"
   pronouns         : "He/Him"
   bio              : "Cryptography Researcher"
-  location         : "CS402, CS EE, IIT Hyderabad, India"
+  location         : "CS-610, CS EE, IIT-H"
   employer         : "IIT Hyderabad"
   uri              : "https://shibamcrs.github.io"
   email            : "shibam@cse.iith.ac.in" 
@@ -173,6 +173,7 @@ exclude:
   - gulpfile.js
   - LICENSE
   - Makefile
+  - cv
   - log
   - node_modules
   - package.json*

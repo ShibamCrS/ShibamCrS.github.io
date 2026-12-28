@@ -1,0 +1,769 @@
+\documentclass[11pt, a4paper]{awesome-cv} % A4 paper size by default, use 'letterpaper' for US letter
+\usepackage[export]{adjustbox}
+\usepackage{enumitem}
+% Add these for better formatting
+\usepackage{microtype}  % Better typography
+\usepackage{booktabs}   % Better tables if needed
+% For Citation
+\usepackage{natbib}
+%\usepackage{apacite}
+\geometry{left=2cm, top=1.5cm, right=2cm, bottom=2cm, footskip=.5cm} % Configure page margins with geometry
+\usepackage{bibentry}
+\bibliographystyle{unsrt}
+
+\usepackage{xkeyval}
+\makeatletter
+\define@key{Gin}{align}[]{}
+\makeatother
+
+\usepackage{hanging}
+\usepackage{needspace}
+\newcommand\publication[1]{%
+    \smallskip\par\hangpara{1.5em}{1}\bibentry{#1}\smallskip
+}
+% Replace manual spacing with consistent commands
+\newcommand{\sectionspace}{\vspace{0.3cm}}
+
+\usepackage{hyperref}
+\usepackage{pdfpages}
+% Define custom colors using HEX codes
+\definecolor{linkblue}{HTML}{007BFF} % A nice, modern blue
+\definecolor{linkred}{HTML}{C00000}  % A dark, professional red for internal links
+\definecolor{linkgreen}{HTML}{008000} % A nice dark green for citations
+
+
+% Better hyperlink setup
+\hypersetup{
+    colorlinks=true,
+    linkcolor=linkred, %awesome,
+    urlcolor=linkblue, %awesome,
+    citecolor=linkgreen, %awesome,
+    pdfauthor={Shibam Ghosh},
+    pdftitle={Shibam Ghosh - CV},
+    pdfsubject={Curriculum Vitae},
+    pdfkeywords={cryptography, research, symmetric-key, cryptanalysis}
+}
+\fontdir[fonts/] % Specify the location of the included fonts
+
+% Color for highlights
+\colorlet{awesome}{awesome-red} 
+%\colorlet{awesome}{awesome-nephritis} 
+%\colorlet{awesome}{awesome-skyblue} 
+% Default colors include: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange, awesome-nephritis, awesome-concrete, awesome-darknight
+%\definecolor{awesome}{HTML}{CA63A8} % Uncomment if you would like to specify your own color
+
+% Colors for text - uncomment and modify
+%\definecolor{darktext}{HTML}{414141}
+%\definecolor{text}{HTML}{414141}
+%\definecolor{graytext}{HTML}{414141}
+%\definecolor{lighttext}{HTML}{414141}
+
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad} % If you would like to change the social information separator from a pipe (|) to something else
+
+%----------------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%	Comment any of the lines below if they are not required
+%----------------------------------------------------------------------------------------
+
+\name{Shibam}{GHOSH}
+\address{CS-610, Department of Computer Science and Engineering, IIT Hyderabad, India}
+% \mobile{+972587858750}
+
+% \email{shibam.math@gmail.com}
+\email{shibam@cse.iith.ac.in}
+%\homepage{sites.google.com/view/shibamcrs}
+\homepage{shibamcrs.github.io}
+%\github{posquit0}
+%\linkedin{posquit0}
+%\skype{skypeid}
+%\stackoverflow{SOid}{SOname}
+%\twitter{@twit}
+%\linkedin{linkedin name}
+%\reddit{reddit account}
+%\xing{xing name}
+%\extrainfo{test} % Other text you want to include on this line
+
+\position{Assistant Professor, IIT Hyderabad, India} % Your expertise/fields
+%\quote{``Make the change that you want to see in the world."} % A quote or statement
+
+\makecvfooter{\today}{Shibam GHOSH~~~·~~~Curriculum vitae}{\thepage} % Specify the letter footer with 3 arguments: (<left>, <center>, <right>), leave any of these blank if they are not needed
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+\nobibliography{../markdown_generator/journal,../markdown_generator/conference,../markdown_generator/preprint}
+%\bibliographystyle{apacite}
+
+\makecvheader % Print the header
+
+%----------------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%	Each section is imported separately, open each file in turn to modify content
+%----------------------------------------------------------------------------------------
+\cvsection{Professional Summary}
+
+Assistant Professor in the \href{https://cse.iith.ac.in/}{Department of Computer Science and Engineering}, \href{https://www.iith.ac.in/}{IIT Hyderabad}. My research focuses on the design and cryptanalysis of cryptographic algorithms, the security analysis of cryptographic implementations, and the practical aspects of cryptanalysis.  
+
+% Demonstrated track record of publications in top-tier venues in cryptography.  
+% Strong foundation in low-latency cipher design, and automated cryptanalytic tooling.
+% I am a {\bf Research Engineer} in the \href{https://www.rocq.inria.fr/secret/index-en.html}{COSMIQ} team at the French National Institute for Research in Digital Science and Technology (\href{https://www.inria.fr/en}{INRIA, Paris}), working with \href{https://who.paris.inria.fr/Leo.Perrin/}{Léo Perrin}.
+% I have completed my {\bf PhD} thesis in the { \bf Department of Computer Science} at the {\bf University of Haifa}, under the supervision of \href{https://www.cs.haifa.ac.il/~orrd/}{Prof. Orr Dunkelman}. I began my doctoral studies in October 2020. Before this, I completed my master's thesis as a research intern at {\bf INRIA, Paris}, under the guidance of \href{https://www.rocq.inria.fr/secret/Anne.Canteaut/English/}{Anne Canteaut} and \href{https://who.paris.inria.fr/Leo.Perrin/}{L{\'e}o Perrin}. 
+
+\cvsection{Research Interests}
+\begin{itemize}[nosep]
+    \item {Design and Cryptanalysis of Cryptographic Algorithms}
+    \item {Security Analysis of Cryptographic Implementations}
+    \item {Practical Aspects of Cryptanalysis}
+    \item {Lightweight Cryptography}
+    \item {Zero-Knowledge Protocols}
+\end{itemize}
+
+
+\cvsection{Education}
+\begin{cventries}
+%------------------------------------------------
+\cventry
+{Master of Technology in Cryptology and Security} % Degree
+{Indian Statistical Institute} % Institution
+{Kolkata, India} % Location
+{2018 -- 2020} % Date(s)
+{ % Description(s) bullet points
+% \begin{cvitems}
+% \item {Awarded prize for achieving highest marks in all the semesters.}
+% \end{cvitems}
+}
+\vspace{-0.2cm}
+\cventry
+{Master of Science in Mathematics} % Degree
+{Presidency University} % Institution
+{Kolkata, India} % Location
+{2015 -- 2017} % Date(s)
+{ 
+% \begin{cvitems}
+% \item{Rank 88 in National Eligibility Test, conducted by Council of Scientific and Industrial Research (CSIR), India}
+% \end{cvitems}
+}
+\vspace{-0.2cm}
+\cventry
+{Bachelor of Science in Mathematics} % Degree
+{Krishnagar Government College} % Institution
+{Krishnagar, India} % Location
+{2012 -- 2015} % Date(s)
+{ 
+% \begin{cvitems}
+% \end{cvitems}
+}
+% \vspace{-0.2cm}
+% \cventry
+% {Higher Secondary Education} % Degree
+% {Kabi Bijoylal H. S. Institute, West Bengal Council of Higher Secondary Education} % Institution
+% {Krishnagar, India} % Location
+% {2010 -- 2012} % Date(s)
+% { 
+% \begin{cvitems}
+% \end{cvitems}
+% }
+% \vspace{-0.2cm}
+% \cventry
+% {Secondary Education} % Degree
+% {Rai Dogachia High School, West Bengal Board of Secondary Education} % Institution
+% {Dogachia, India} % Location
+% {2005 -- 2010} % Date(s)
+% { 
+% \begin{cvitems}
+% \end{cvitems}
+% }
+\end{cventries}
+\vspace{-0.5cm}
+%----------------------------------------------------------------------------------------
+%	SECTION TITLE
+%----------------------------------------------------------------------------------------
+\cvsection{Research Experience}
+%----------------------------------------------------------------------------------------
+%	SECTION CONTENT
+%----------------------------------------------------------------------------------------
+\begin{cventries}
+%------------------------------------------------
+\cventry
+{Assistant Professor} % Job title
+{Department of Computer Science and Engineering, IIT Hyderabad} % Organization
+{Hyderabad, India} % Location
+{2026 -- Present} % Date(s)
+{}
+
+\cventry
+{Research Engineer/Postdoctoral Researcher} % Job title
+{Institut national de recherche en sciences et technologies du numérique (INRIA)} % Organization
+{Paris, France} % Location
+{Jan 2025 -- 2026} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://who.paris.inria.fr/Leo.Perrin/}{Léo Perrin}
+\item Focus Area: Design and analysis of application specific symmetric-key primitives
+% for advanced cryptographic protocols such as \textsf{MPC}, \textsf{ZKP}, and \textsf{FHE}
+\end{cvitems}
+}
+
+\cventry
+{Research Intern} % Job title
+{Ethereum Foundation} % Organization
+{Remote} % Location
+{Oct 2024 -- Dec 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://www.khovratovich.info/}{Dmitry Khovratovich}
+\item Focus Area: Analysis of post-quantum secure digital signature schemes based on \textsf{MPC-in-the-head} and \textsf{VOLE-in-the-head}
+\end{cvitems}
+}
+
+\cventry
+{PhD} % Job title
+{University of Haifa} % Organization
+{Haifa, Israel} % Location
+{Oct 2020 -- Dec 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://www.cs.haifa.ac.il/~orrd/}{Prof. Orr Dunkelman}
+\item PhD research focused on symmetric cryptanalysis and primitive design, with key contributions including:
+\begin{itemize}[nosep]
+\item Security Analysis of NIST standard \textsf{AES} and \textsf{SHA3}
+\item Security Analysis of Arm’s Pointer Authentication Code (PAC) \textsf{FEAT{\_}PACQARMA3}
+\item Co-designed low-latency tweakable block cipher \textsf{QARMAv2} for memory encryption
+\item Co-designed low-latency tweakable block cipher \textsf{ChiLow} for embedded code encryption
+\item Algebraic cryptanalysis of NIST LwC candidates (\textsf{Ascon}, \textsf{KNOT}, \textsf{TinyJAMBU}, \textsf{Xoodyak})
+\item Fault attacks on \textsf{GIFT} and \textsf{Present}
+\item Thesis: ``Mathematical Techniques in Symmetric-Key Cryptanalysis" (\href{https://haifa.alma.exlibrisgroup.com/discovery/delivery/972HAI_MAIN:HAU/12347270280002791?lang=en}{available online})
+\end{itemize}
+\end{cvitems}
+}
+
+% \item My PhD research has centered on cryptanalysis, focusing on the design and analysis of symmetric primitives. 
+% \item A significant portion of my work is dedicated to the algebraic cryptanalysis of these primitives. Some key contributions:
+% \begin{itemize}
+% \item An enhanced Fast Fourier Transform-based key-recovery attack on 6-round \textsf{AES}.
+% \item Algebraic cryptanalysis of NIST LwC candidates \textsf{Ascon}, \textsf{KNOT}, and \textsf{TinyJAMBU}.
+% \item Distinguishers derived from the structural symmetry of \textsf{SHA3}, \textsf{Xoodyak}, and the Belarusian standard \textsf{bash}.
+% \item Division property-based fault attacks on the \textsf{GIFT} and \textsf{Present} ciphers.
+% \end{itemize}
+% \item In addition to cryptanalysis, I have co-designed the tweakable block cipher \textsf{QARMAv2}, tailored for memory protection.
+% \item My research also extends into the area of re-keying techniques, where I have analyzed the security of the IETF/ISO standard Advanced CryptoPro Key Meshing (\textsf{ACPKM}) internal rekeying technique, widely used in Russian variants of TLS and CMS.
+
+\cventry
+{Research Intern} % Job title
+{Institut national de recherche en sciences et technologies du numérique (INRIA)} % Organization
+{Paris, France} % Location
+{Jan 2020 -- July 2020} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Supervisor: \href{https://www.rocq.inria.fr/secret/Anne.Canteaut/English/}{Anne Canteaut}, \href{https://who.paris.inria.fr/Leo.Perrin/}{L{\'e}o Perrin}
+\item Research focus: Cryptographic Boolean functions and the Big APN Problem
+\item Developed novel approach using Quadratic Indicator Cubes (QIC) to analyze quadratic APN functions
+\item Master's Thesis: ``On the QIC of quadratic APN functions" (\href{https://hal.inria.fr/hal-03135737/}{available online})
+\end{cvitems}
+}
+
+% \cventry
+% {Independent Researcher \& Math Tutor} % A clear, professional title
+% {Self-Employed} % Organization is accurate and standard
+% {Kolkata, India} % Location where you were based
+% {Sept 2017 -- June 2018} % Date(s)
+% {
+% \begin{cvitems}
+% \item Explored the intersection of applied mathematics and computer science, defining my subsequent research trajectory in cryptography. 
+% \end{cvitems}
+% }
+% \begin{cvitems}
+% \item Supervisor: \href{https://www.rocq.inria.fr/secret/Anne.Canteaut/English/}{Anne Canteaut}, \href{https://who.paris.inria.fr/Leo.Perrin/}{L{\'e}o Perrin}
+% \item {Master's Dissertation: On the QIC of quadratic APN functions (available online \href{https://hal.inria.fr/hal-03135737/}{here})}
+% \item My master's research focused on cryptographic Boolean functions, with particular emphasis on the Big APN Problem.
+% \item Our goal was to generate quadratic APN functions of size $\geq 8$.
+% \item The search for APN permutations and their classification has been an open challenge for over 25 years.
+% \item Our core approach involved representing a quadratic vectorial Boolean function using a cubic structure called a Quadratic Indicator Cube (QIC) and identifying the criteria associated with this cube that are necessary and sufficient for a function to be APN.
+% \end{cvitems}
+
+\end{cventries}
+
+\cvsection{Publications}
+\cvsubsection{Journal Articles}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, series=pubs]
+    \item \publication{BhattacharjeeBDDGM26}, \url{https://doi.org/10.1007/s10623-026-01978-9}
+    \item \publication{DBLP:journals/tosc/BakGLMNP26}, \url{https://doi.org/10.46586/tosc.v2026.i1.119-147}
+    \item \publication{DBLP:journals/cic/ChakrabortiGIK26}, \url{https://doi.org/10.62056/ak2i5wol7}
+    \item \publication{DBLP:journals/tosc/DattaDGLN25}, 
+   \url{https://doi.org/10.46586/tosc.v2025.i3.183-229}
+\item \publication{Kundu_Ghosh_Aikata_Saha_2025}, \url{https://doi.org/10.46586/tches.v2025.i3.614-643}
+    \item \publication{DBLP:journals/tosc/AvanziDG25}, \url{https://doi.org/10.46586/tosc.v2025.i1.380-419}
+    \item \publication{DBLP:journals/tosc/NagelerGJE25}, \url{https://doi.org/10.46586/tosc.v2025.i1.471-514}
+    \item \publication{DBLP:journals/dcc/SuryawanshiGSR25}, \url{https://doi.org/10.1007/s10623-024-01502-x}
+    \item \publication{DBLP:journals/tosc/AvanziBDEGNR23}, \url{https://doi.org/10.46586/tosc.v2023.i3.25-73}
+    \item \publication{DBLP:journals/tosc/DunkelmanGL23a} 
+ , \url{ https://doi.org/10.46586/tosc.v2023.i2.176-188}
+    \item \publication{DBLP:journals/tosc/DunkelmanGL23}, \url{https://doi.org/10.46586/tosc.v2023.i1.41-66} 
+\end{enumerate}
+\cvsubsection{Conference Papers}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+    \item \publication{SauGSR26}, \url{https://doi.org/10.1007/978-981-92-7773-5_12}
+    \item \publication{DBLP:conf/eurocrypt/BelkheyarDGLMPRSSAV25}, \url{https://doi.org/10.1007/978-3-031-91107-1_8}
+    \item \publication{DBLP:conf/eurocrypt/DunkelmanGKLMM24}, \url{https://doi.org/10.1007/978-3-031-58716-0_5}
+    \item \publication{DBLP:conf/isw/AnandGIS24}, \url{https://doi.org/10.1007/978-3-031-75757-0_5}
+    \item \publication{DBLP:conf/indocrypt/GhoshKRS24}, \url{https://doi.org/10.1007/978-3-031-80311-6\_7}
+    \item \publication{DBLP:conf/acns/KunduGSR23}, \url{https://doi.org/10.1007/978-3-031-33488-7_4} 
+    \item \publication{DBLP:conf/indocrypt/DunkelmanGL22}, \url{https://doi.org/10.1007/978-3-031-22912-1_16}
+    \item \publication{DBLP:conf/indocrypt/DattaDG22}, \url{https://doi.org/10.1007/978-3-031-22912-1_7}
+    \item \publication{DBLP:conf/latincrypt/GhoshD21}, \url{https://doi.org/10.1007/978-3-030-88238-9_13}
+    \item \publication{BFA2021} (available online \url{https://boolean.w.uib.no/files/2021/08/BFA_2021_abstract_16.pdf})
+\end{enumerate}
+\cvsubsection{ePrint Archive}
+\begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+    \item \publication{cryptoeprint:2025/2053}
+    \item \publication{cryptoeprint:2025/1918}
+    \item \publication{cryptoeprint:2025/1227}
+    \item \publication{cryptoeprint:2024/1186}
+\end{enumerate}
+
+
+
+% \input{cv-sections/publications.tex}
+% \clearpage
+%------------------------------------------------    
+\graphicspath{{pics/}}
+
+\cvsection{Key Contributions}
+\begin{cventries}
+%---------------------------------------------------------
+\cventry
+    {Key Recovery Attack} % Role
+    {Enhanced Attack on 6-Round \textsf{AES}} % Event
+    {\href{https://github.com/ShibamCrS/Partial_Sums_Meet_FFT}{\flag{git.png} GitHub}}
+    {{\bf Eurocrypt 2024}} % Date(s)
+    {
+    \begin{cvitems}
+        \item Fast Fourier Transform (FFT) technique for practical key recovery attacks on 6-round \textsf{AES}
+        \item Full implementation and verification on Amazon AWS cloud infrastructure 
+    \end{cvitems}
+    }
+
+\cventry
+    {Security Analysis}
+    {Cryptanalysis of ARM Pointer Authentication Code (PAC)}
+    {\href{https://github.com/ShibamCrS/DifferentialAttackPACQARMA3}{\flag{git.png} GitHub}}
+    {{\bf FSE 2025}}
+    {
+    \begin{cvitems}
+    \item Cryptanalysis of ARM's \textsf{FEAT\_PACQARMA3} utilized in the Arm A-profile and M-profile architectures
+    \item SAT-based automated tool for security assessment against differential attacks
+    \item Co-designed \textsf{QARMAv2} block cipher as an alternative to use in Pointer Authentication Code (PAC)
+    \end{cvitems}
+    }
+
+\cventry
+    {Cryptanalytic Tool}
+    {AutoDiVer: \#SAT-based Automated Differential Verification}
+    {\href{https://github.com/isec-tugraz/AutoDiVer}{\flag{git.png} GitHub}}
+    {{\bf FSE 2025}}
+    {
+    \begin{cvitems}
+        \item Automated framework for verifying differential characteristics
+        \item Computing exact probabilities and conditions for the weak-key space using count SAT solvers
+    \end{cvitems}
+    }
+
+\cventry
+    {Primitive Design}
+    {\textsf{ChiLow}: Low-Latency Tweakable Block Cipher}
+    {}
+    {{\bf Eurocrypt 2025}}
+    {
+    \begin{cvitems}
+        \item Co-designed tweakable block cipher \textsf{ChiLow} for embedded code encryption
+    \end{cvitems}
+    }
+
+\cventry
+    {Fault Attack}
+    {Advanced Cryptanalysis Techniques in Fault Attacks}
+    {\href{https://github.com/ShibamCrS/Tofa.git}{\flag{git.png} GitHub}}
+    {{\bf CHES 2025}}
+    {
+    \begin{cvitems}
+        \item Advanced cryptanalysis techniques applied to fault attacks on \textsf{GIFT} and \textsf{GIFT}-like ciphers
+        \item Full implementation and hardware verification using ChipWhisperer Lite platform
+        \end{cvitems}
+    }
+
+% \cventry
+%     {Practical Attack}
+%     {Forgery Attack on NIST LwC Finalist \textsf{TinyJAMBU}}
+%     {\href{https://github.com/ShibamCrS/TinyAtttacksOnTinyJambu.git}{\flag{git.png} GitHub}}
+%     {{\bf FSE 2023}}
+%     {
+%     \begin{cvitems}
+%         \item Practical related-key forgery attacks on \textsf{TinyJAMBU-v2}
+%     \end{cvitems}
+%     }
+
+\end{cventries}
+
+
+% \cvsection{Ongoing Projects}
+
+
+%-------------------------------------------------------------------------------
+%	CONTENT
+%-------------------------------------------------------------------------------
+%\begin{cventries}
+
+
+%%---------------------------------------------------------
+%\cventry
+%    {Security Analysis} % Role
+%    {Cryptanalysis of \textsf{ARADI} cipher from US National Security Agency (NSA)} % Event
+%    {\flag{C__.png}} % Location
+%    {} % Date(s)
+%    {
+%      \begin{cvitems} % Description(s)
+%{
+%        \item We aim to propose an Even-Mansour variant of white-box secure cipher family
+%        \item The main objective is to achieve space-hardness and longevity security in specific adversarial environments.
+%}
+%      \end{cvitems}
+%    }
+%\end{cventries}
+
+%\cventry
+%    {Primitive Design} % Role
+%    {White-Box Secure Cipher} % Event
+%    {\flag{C__.png}} % Location
+%    {} % Date(s)
+%    {
+%      \begin{cvitems} % Description(s)
+%{
+%        \item We aim to propose an Even-Mansour variant of white-box secure cipher family
+%        \item The main objective is to achieve space-hardness and longevity security in specific adversarial environments.
+%}
+%      \end{cvitems}
+%    }
+%\end{cventries}
+\cvsection{Research Talks Delivered}
+
+\begin{cvhonors}
+\cvhonor
+{Cryptanalysis of TFHE-Friendly Cipher FRAST} % Award
+{FSE} % Event
+{Singapore} % Location
+{2026} % Date(s)
+
+\cvhonor
+{Differential Cryptanalysis of the Arm’s FEAT\_PACQARMA3 Feature} % Award
+{FSE} % Event
+{Rome, Italy} % Location
+{2025} % Date(s)
+
+\cvhonor
+{Improved key-recovery attacks on ARADI} % Award
+{Crypto Winter School} % Event
+{IIT Bhilai, India} % Location
+{2025} % Date(s)
+
+\cvhonor
+{Partial Sums Meet FFT: Improved Attack on 6-Round AES} % Award
+{Eurocrypt} % Event
+{Zurich, Switzerland} % Location
+{2024} % Date(s)
+
+\cvhonor
+{Attacking the IETF/ISO Standard for Internal Re-keying CTR-ACPKM} % Award
+{FSE} % Event
+{Kobe, Japan} % Location
+{2023} % Date(s)
+
+\cvhonor
+{Full Round Zero-Sum Distinguishers on TinyJAMBU-128 and TinyJAMBU-192} % Award
+{Indocrypt} % Event
+{Kolkata, India} % Location
+{2022} % Date(s)
+
+% \cvhonor
+% {Tools In Cryptanalysis} % Award
+% {Invited Talk at MSAST 2022} % Event
+% {Vitual} % Location
+% {2022} % Date(s)
+
+\cvhonor
+{Automatic Search for Bit-based Division Property} % Award
+{Latincrypt} % Event
+{Virtual} % Location
+{2021} % Date(s)
+
+\cvhonor
+{Some Experimental Results on Quadratic APN Functions} % Award
+{BFA} % Event
+{Virtual} % Location
+{2021} % Date(s)
+\end{cvhonors}
+
+
+\cvsection{Teaching Experience}
+\begin{cventries}
+\cventry
+{Instructor} % Job title
+{IIT Hyderabad} % Organization
+{Hyderabad, India} % Location
+{July -- December 2026} % Date(s)
+{
+\begin{cvitems}
+\item CS1010: Discrete Maths for Computer Science
+\item CS6160: Cryptology
+\end{cvitems}
+}
+
+\cventry
+{Teaching Assistant} % Job title
+{University of Haifa} % Organization
+{Haifa, Israel} % Location
+{2022 -- 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item Introduction to cryptography, Spring Semester, 2022 (lecturer in charge: Prof. Orr Dunkelman)
+\item Introduction to cryptography, Spring Semester, 2023 (lecturer in charge: Prof. Orr Dunkelman)
+\item Introduction to cryptography, Spring Semester, 2024 (lecturer in charge: Prof. Orr Dunkelman)
+\item Israeli School on Biometrics, 2024 (lecturer in charge: Prof. Orr Dunkelman)
+\end{cvitems}
+}
+\end{cventries}
+
+
+
+\needspace{10\baselineskip}
+\cvsection{Other Professional Activities}
+\begin{cventries}
+\cventry
+{Editorial Board} % Job title
+{}
+{}
+{}
+% {University of Haifa} % Organization
+% {Haifa, Israel} % Location
+% {2022 -- 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item \href{https://tosc.iacr.org/index.php/ToSC/Board}{IACR Transactions on Symmetric Cryptology (ToSC)}, 2026-2027
+\end{cvitems}
+}
+\cventry
+{Program Committee For Conferences} % Job title
+{}
+{}
+{}
+% {University of Haifa} % Organization
+% {Haifa, Israel} % Location
+% {2022 -- 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item \href{https://eurocrypt.iacr.org/}{EUROCRYPT} 2027
+\item \href{https://isc25.skku.edu/committee/}{Information Security Conference (ISC)} 2025
+\item \href{https://www.encrypt-on.com/activities/conferences/lightsec-2025/conference-organization/}{Lightweight Cryptography for Security and Privacy (LightSEC)} 2026, 2025
+\end{cvitems}
+}
+\cventry
+{Reviewer For Journals} % Job title
+{}
+{}
+{}
+% {University of Haifa} % Organization
+% {Haifa, Israel} % Location
+% {2022 -- 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item \href{https://link.springer.com/journal/10623}{Designs, Codes and Cryptography (DCC)} 2025, 2024, 2023, 2022
+\item \href{https://www.sciencedirect.com/journal/finite-fields-and-their-applications}{Finite Fields and Applications (FFA)} 2025
+\item \href{https://dl.acm.org/journal/tops}{ACM Transactions on Privacy and Security (TOPS)} 2025
+\item \href{https://www.sciencedirect.com/journal/journal-of-information-security-and-applications}{Journal of Information Security and Applications (JISA)} 2025
+\end{cvitems}
+}
+\cventry
+{Sub-reviewer For Conferences} % Job title
+{}
+{}
+{}
+% {University of Haifa} % Organization
+% {Haifa, Israel} % Location
+% {2022 -- 2024} % Date(s)
+{ % Description(s) of tasks/responsibilities
+\begin{cvitems}
+\item \href{https://crypto.iacr.org/}{CRYPTO} 2026
+\item \href{https://eurocrypt.iacr.org/}{Eurocrypt} 2026
+\item \href{https://asiaccs2026.cse.iitkgp.ac.in/}{ACM ASIACCS} 2026
+\item \href{https://asiacrypt.iacr.org/}{Asiacrypt} 2024
+\item \href{https://sacworkshop.org/}{Selected Areas in Cryptography (SAC)} 2025, 2024
+\end{cvitems}
+}
+
+\end{cventries}
+
+% \begin{itemize}[nosep]
+%     \item Member of the editorial board of the \href{https://tosc.iacr.org/index.php/ToSC/Board}{IACR Transactions on Symmetric Cryptology (ToSC)}, 2026-2027
+%     \item {\bf Program Committee For Conferences:}
+%         \begin{itemize}[nosep]
+%             % \item Fast Software Encryption (FSE) 2027
+%             \item \href{https://isc25.skku.edu/committee/}{Information Security Conference (ISC)} 2025
+%             \item \href{https://www.encrypt-on.com/activities/conferences/lightsec-2025/conference-organization/}{Lightweight Cryptography for Security and Privacy (LightSEC)} 2025
+%         \end{itemize}
+%     \item {\bf Reviewer For Journals:}
+%         \begin{itemize}[nosep]
+%             \item \href{https://link.springer.com/journal/10623}{Designs, Codes and Cryptography (DCC)} 2025, 2024, 2023, 2022
+%             \item \href{https://www.sciencedirect.com/journal/finite-fields-and-their-applications}{Finite Fields and Applications (FFA)} 2025
+%             \item \href{https://www.sciencedirect.com/journal/journal-of-information-security-and-applications}{Journal of Information Security and Applications (JISA)} 2025
+%         \end{itemize}
+
+% \item {\bf Reviewer For Conferences:}
+%     \begin{itemize}[nosep]
+%         \item \href{https://eurocrypt.iacr.org/}{Eurocrypt} 2026
+%         \item \href{https://asiaccs2026.cse.iitkgp.ac.in/}{ACM ASIACCS} 2026
+%         \item \href{https://asiacrypt.iacr.org/}{Asiacrypt} 2024
+%         \item \href{https://sacworkshop.org/}{Selected Areas in Cryptography (SAC)} 2025, 2024
+%     \end{itemize}
+% \end{itemize}
+% \begin{itemize}[nosep]
+% \item Fast Software Encryption (FSE) 2027
+% \item Lightweight Cryptography for Security and Privacy (LightSEC) 2025
+% \item Information Security Conference (ISC) 2025
+% \end{itemize}
+
+% \cvsubsection{Reviewer}
+% \begin{itemize}[nosep]
+% \item Journal of Information Security and Applications (JISAS) 2025
+% \item Designs, Codes and Cryptography (DCC) 2025, 2024, 2023, 2022
+% \item Finite Fields and Their Applications (FFA) 2025
+% \item (Subreviewer) Eurocrypt 2026, Asiacrypt 2025, SAC 2025, 2024, AsiaCCS 2026 
+% \end{itemize}
+
+\cvsection{Awards}
+
+\begin{cvhonors}
+% \cvhonor
+% {Israeli Science Foundation (ISF) Fellowship} % Award
+% {Israeli Science Foundation (ISF)} % Event
+% {Haifa, Israel} % Location
+% {2021} % Date(s)
+
+\cvhonor
+{Data Science Research Center (DSRC) Fellowship} % Award
+{University of Haifa} % Event
+{Haifa, Israel} % Location
+{2020} % Date(s)
+
+\cvhonor
+{Awarded departmental-topper prize} % Award
+{Indian Statistical Institute} % Event
+{Kolkata, India} % Location
+{2020} % Date(s)
+
+\cvhonor
+{Rank 88 in National Eligibility Test} % Award
+{Council of Scientific and Industrial Research (CSIR), India} % Event
+{Kolkata, India} % Location
+{2019} % Date(s)
+\end{cvhonors}
+
+\cvsection{Technical Skills}
+
+\pointskill{\flag{C__.png}}{C, C++}{4}
+\pointskill{\flag{python.png}}{python, SageMath}{4}
+\pointskill{\flag{rust.png}}{Rust}{3}
+\pointskill{\flag{git.png}}{Git}{4}
+% \pointskill{\flag{qiskit.png}}{Qiskit}{3}
+
+% \cvsection{Languages}
+% \begin{cvskills}
+
+% \cvskill
+% {Native} % Category
+% {Bengali} % Skills
+
+% \cvskill
+% {Fluent} % Category
+% {English, Hindi} % Skills
+
+% \end{cvskills}
+%----------------------------------------------------------------------------------------
+
+% \includepdf[pages=-]{../professional_documents/1.pdf}
+% \includepdf[pages=-]{../professional_documents/2.pdf}
+% \includepdf[pages=-]{../professional_documents/3.pdf}
+% \includepdf[pages=-]{../professional_documents/4.pdf}
+% \includepdf[pages=-]{../professional_documents/5.pdf}
+% \includepdf[pages=-]{../professional_documents/6.pdf}
+% \includepdf[pages=-]{../professional_documents/7.pdf}
+% Journals
+\newcommand{\qone}{\textcolor{green!70!black}{Q1}}
+\newcommand{\qtwo}{\textcolor{orange!85!black}{Q2}}
+\newcommand{\qthree}{\textcolor{orange!60!black}{Q3}}
+\newcommand{\qfour}{\textcolor{red!80!black}{Q4}}
+
+% Conferences
+\newcommand{\confas}{\textcolor{purple!80!black}{A*}}
+\newcommand{\confa}{\textcolor{red!70!black}{A}}
+\newcommand{\confb}{\textcolor{blue!70!black}{B}}
+\newcommand{\confc}{\textcolor{gray!70!black}{C}}
+
+
+% \cvsection{Publications}
+
+% \cvsubsection{Publication Policy in Cryptography Research}
+
+% Before presenting my list of publications, I would like to provide some context regarding publication practices in cryptography research and outline the criteria I have used for ranking journals and conferences.
+% \begin{itemize}
+%     \item In cryptography, unlike many other academic disciplines, the most prestigious and competitive publications appear in top conferences rather than journals.
+%     \item The three flagship conferences in the field are {\bf Crypto, Eurocrypt, and Asiacrypt}, each covering all major branches of cryptography --- including symmetric cryptography, public-key cryptography, post-quantum cryptography, and related areas.
+%     \item Two specialized leading conferences follow in prominence:
+%     \begin{itemize}
+%         \item {\bf FSE (Fast Software Encryption)}: The top venue focused on symmetric cryptography.
+%         \item {\bf CHES (Cryptographic Hardware and Embedded Systems)}: The foremost conference dedicated to the hardware and software security of cryptographic implementations.
+%     \end{itemize}
+%     \item Both FSE and CHES have recently adopted a hybrid journal/conference format, with publications appearing in:
+%     \begin{itemize}
+%         \item {\bf ToSC (Transactions on Symmetric Cryptology)} for FSE
+%         \item {\bf TCHES (Transactions on Cryptographic Hardware and Embedded Systems)} for CHES
+%     \end{itemize}
+% \item All five conferences are organized by the International Association for Cryptologic Research (IACR), \url{https://www.iacr.org/}.
+% \item In cryptographic research, it is customary to list authors {\bf alphabetically}, with rare exceptions, and this convention has been followed in my publications as well. Notably, Indian researchers sometimes follow a different convention for author order.
+% \item Journal rankings (\qone --- \qfour) are determined according to the {\bf SJR} (Scimago Journal Rank, \url{https://www.scimagojr.com/}), while conference rankings (\confas --- \confc, or national conferences) are based on the {\bf ICORE} (\url{https://www.core.edu.au/conference-portal}) ratings, as ranked in the year of publication. 
+% \end{itemize}
+
+% \cvsubsection{Journal Articles}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, series=pubs]
+%     \item \publication{DBLP:journals/tosc/DattaDGLN25}, 
+%    \url{https://doi.org/10.46586/tosc.v2025.i3.183-229} (SJR 2024 Ranking: \qtwo)
+% \item \publication{Kundu_Ghosh_Aikata_Saha_2025}, \url{https://doi.org/10.46586/tches.v2025.i3.614-643} (SJR 2024 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/AvanziDG25}, \url{https://doi.org/10.46586/tosc.v2025.i1.380-419} (SJR 2024 Ranking: \qtwo)
+%     \item \publication{DBLP:journals/tosc/NagelerGJE25}, \url{https://doi.org/10.46586/tosc.v2025.i1.471-514} (SJR 2024 Ranking: \qtwo)
+%     \item \publication{DBLP:journals/dcc/SuryawanshiGSR25}, \url{https://doi.org/10.1007/s10623-024-01502-x} (SJR 2024 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/AvanziBDEGNR23}, \url{https://doi.org/10.46586/tosc.v2023.i3.25-73} (SJR 2023 Ranking: \qone)
+%     \item \publication{DBLP:journals/tosc/DunkelmanGL23a} 
+%  , \url{ https://doi.org/10.46586/tosc.v2023.i2.176-188} (SJR 2023 Ranking: \qone)
+%     \item \bibentry{DBLP:journals/tosc/DunkelmanGL23}, \url{https://doi.org/10.46586/tosc.v2023.i1.41-66} (SJR 2023 Ranking: \qone) 
+% \end{enumerate}
+% \cvsubsection{Conference Papers}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{EWEMrL}, \url{https://doi.org/10.62056/ak2i5wol7}
+%     \item \publication{DBLP:conf/eurocrypt/BelkheyarDGLMPRSSAV25}, \url{https://doi.org/10.1007/978-3-031-91107-1_8} (CORE2023 Ranking: \confas)
+%     \item \publication{DBLP:conf/eurocrypt/DunkelmanGKLMM24}, \url{https://doi.org/10.1007/978-3-031-58716-0_5} (CORE2023 Ranking: \confas)
+%     \item \publication{DBLP:conf/isw/AnandGIS24}, \url{https://doi.org/10.1007/978-3-031-75757-0_5} (CORE2023 Ranking: \confc)
+%     \item \publication{DBLP:conf/indocrypt/GhoshKRS24}, \url{https://doi.org/10.1007/978-3-031-80311-6\_7} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/acns/KunduGSR23}, \url{ https://doi.org/10.1007/978-3-031-33488-7_4} (CORE2023 Ranking: \confb) 
+%     \item \publication{DBLP:conf/indocrypt/DunkelmanGL22}, \url{ https://doi.org/10.1007/978-3-031-22912-1_16} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/indocrypt/DattaDG22}, \url{ https://doi.org/10.1007/978-3-031-22912-1_7} (CORE2023 Ranking: National INDIA)
+%     \item \publication{DBLP:conf/latincrypt/GhoshD21}, \url{ https://doi.org/10.1007/978-3-030-88238-9_13}
+%     \item \publication{BFA2021} (available online \url{https://boolean.w.uib.no/files/2021/08/BFA_2021_abstract_16.pdf})
+% \end{enumerate}
+% \cvsubsection{ePrint Archive}
+% \begin{enumerate}[label=\arabic*., ref=\arabic*, leftmargin=*, resume=pubs]
+%     \item \publication{cryptoeprint:2025/1918}
+%     \item \publication{cryptoeprint:2025/1346}
+%     \item \publication{cryptoeprint:2025/1227}
+%     \item \publication{cryptoeprint:2024/2049}
+% \end{enumerate}
+
+
+\end{document}
