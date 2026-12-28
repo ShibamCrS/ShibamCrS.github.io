@@ -64,35 +64,9 @@
   &:hover { background: rgba(127, 127, 127, 0.15); }
 }
 
-// Dark mode styles
-body.dark-mode {
-  background-color: #1e1e1e;
-  color: #e0e0e0;
-}
-
-body.dark-mode a {
-  color: #8ab4f8;
-}
-
-/* Dark mode for the header */
-body.dark-mode .masthead {
-  background-color: #333; /* Change header background */
-  color: #e0e0e0; /* Change header text color */
-}
-
-/* Dark mode for the footer */
-body.dark-mode .footer {
-  background-color: #333; /* Change footer background */
-  color: #e0e0e0; /* Change footer text color */
-}
-
 body {
   transition: background-color 0.3s, color 0.3s;
 }
-
-body.dark-mode .site-header,
-body.dark-mode .page__footer {
-  transition: background-color 0.3s, color 0.3s;
-}
+// dark mode colours: _sass/_dark.scss
 
 

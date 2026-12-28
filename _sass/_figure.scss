@@ -57,12 +57,12 @@
 }
 
 body.dark-mode .cfig {
-  --ink: #dcdcdc;
-  --e-fill: #3a2f47;
+  --ink: #d6dde6;
+  --e-fill: #2c2640;
   --e-stroke: #b79ad6;
-  --f-fill: #4a2b2e;
+  --f-fill: #3d2229;
   --f-stroke: #e08585;
-  --bubble: #2a2a2a;
+  --bubble: #1a222c;
 
   .cfig__box, .cfig__bubble { filter: drop-shadow(1px 2px 2px rgba(0, 0, 0, 0.6)); }
 }

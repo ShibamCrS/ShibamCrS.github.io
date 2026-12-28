@@ -1,4 +1,6 @@
-// Dark mode toggle (button lives in the top bar, see _includes/masthead.html)
+// Dark mode toggle (button lives in the top bar, see _includes/masthead.html).
+// Dark is the default and is applied by an inline script at the top of <body>
+// in _layouts/default.html; only an explicit choice of light mode is stored.
 var darkToggle = document.getElementById('dark-mode-toggle');
 
 function setDarkIcon() {
@@ -9,21 +11,15 @@ function setDarkIcon() {
   darkToggle.textContent = dark ? '☀️' : '🌙';
 }
 
-// Check if the user has a saved preference
-if (localStorage.getItem('theme') === 'dark') {
-  document.body.classList.add('dark-mode');
-}
 setDarkIcon();
 
-// Toggle dark mode on button click
 darkToggle.addEventListener('click', function () {
   document.body.classList.toggle('dark-mode');
 
-  // Save the user's preference
   if (document.body.classList.contains('dark-mode')) {
-    localStorage.setItem('theme', 'dark');
+    localStorage.removeItem('theme');        // back to the default
   } else {
-    localStorage.removeItem('theme');
+    localStorage.setItem('theme', 'light');  // remember the choice of light
   }
   setDarkIcon();
 });

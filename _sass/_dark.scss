@@ -3,11 +3,14 @@
    (body.dark-mode is toggled by assets/js/dark-mode.js)
    ========================================================================== */
 
-$dk-bg: #1e1e1e;      // page background in dark mode (see main.scss)
-$dk-panel: #2a2a2a;   // cards and panels
-$dk-line: #4a4a4a;
-$dk-text: #e0e0e0;
-$dk-muted: #a8a8a8;
+// palette: deep blue-black, editor/terminal style
+$dk-bg: #0f141a;      // page background
+$dk-bar: #161c24;     // top bar and footer
+$dk-panel: #1a222c;   // cards and panels
+$dk-line: #2d3743;    // borders, dividers, timeline axis
+$dk-text: #d6dde6;    // body text
+$dk-muted: #8b98a8;   // secondary text
+$dk-link: #6cb6ff;    // links
 
 // the theme gives <html> a white background, which shows around the footer
 html.dark-mode,
@@ -16,10 +19,26 @@ html:has(body.dark-mode) {
 }
 
 body.dark-mode {
+  background-color: $dk-bg;
+  color: $dk-text;
+
+  a { color: $dk-link; }
+  a:hover { color: lighten($dk-link, 12%); }
+
+  hr { border-color: $dk-line; }
+  .page__content h2 { border-bottom-color: #e67e22; }
+
+  // sidebar
+  .author__urls, .author__urls a, .author__content { color: $dk-text; }
+  .author__urls-wrapper .btn { background: $dk-panel; color: $dk-text; border-color: $dk-line; }
+  // on small screens the sidebar links open as a dropdown panel
+  @media (max-width: 924px) {
+    .author__urls { background: $dk-bar; border-color: $dk-line; }
+  }
 
   // ---- footer ----
   .page__footer {
-    background: #2b2b2b;
+    background: $dk-bar;
     border-top-color: $dk-line;
     color: $dk-muted;
   }
@@ -31,7 +50,7 @@ body.dark-mode {
   .masthead__inner-wrap,
   .greedy-nav,
   .greedy-nav .hidden-links {
-    background: #2b2b2b;
+    background: $dk-bar;
   }
   .masthead { border-bottom-color: $dk-line; }
   .masthead__menu-item a,
@@ -40,7 +59,7 @@ body.dark-mode {
   .greedy-nav a:hover { color: #e67e22; }
   .greedy-nav .hidden-links { border-color: $dk-line; }
   .greedy-nav .hidden-links::before { border-color: $dk-line transparent; }
-  .greedy-nav .hidden-links::after { border-color: #2b2b2b transparent; }
+  .greedy-nav .hidden-links::after { border-color: $dk-bar transparent; }
 
   // ---- career timeline ----
   .tl {
@@ -64,12 +83,12 @@ body.dark-mode {
   }
 
   // ---- CV page ----
-  .cv__entry { border-bottom-color: #333; }
+  .cv__entry { border-bottom-color: $dk-line; }
   .cv__date, .cv__place, .cv__sublabel { color: $dk-muted; }
   .cv__stat { background: $dk-panel; }
-  a.cv__stat:hover { background: #3a3a3a; }
+  a.cv__stat:hover { background: lighten($dk-panel, 6%); }
   .cv__stat span { color: $dk-muted; }
-  .cv__card { border-color: #3a3a3a; border-top-color: #e67e22; background: $dk-panel; }
+  .cv__card { border-color: $dk-line; border-top-color: #e67e22; background: $dk-panel; }
   .cv__tags li {
     border-color: rgba(230, 126, 34, 0.45);
     background: rgba(230, 126, 34, 0.12);
