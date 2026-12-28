@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Orange accent used across the site (same as the CV page)
+   ========================================================================== */
+
+$accent: #e67e22;
+
+.page__title {
+  color: $accent;
+}
+
+// Section headings, styled like the CV's section headings
+// (.archive > h2 = category headings on Publications; paper titles there are
+//  h2.archive__item-title inside list items, so they are not affected)
+.page__content h2,
+.archive > h2 {
+  margin-top: 1.6em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid $accent;
+  color: $accent;
+}
+
+.page__content h3 {
+  color: darken($accent, 8%);
+}
+
+// Bold lead-ins such as "Current affiliation." on the homepage
+.page__content p > strong:first-child {
+  color: darken($accent, 8%);
+}
+
+// Top bar: highlight the menu on hover
+.masthead__menu-item a:hover {
+  color: $accent;
+}
