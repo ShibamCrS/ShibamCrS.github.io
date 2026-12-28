@@ -2,8 +2,11 @@
 var darkToggle = document.getElementById('dark-mode-toggle');
 
 function setDarkIcon() {
+  var dark = document.body.classList.contains('dark-mode');
+  // <html> paints the strip around the footer, so it needs the class too
+  document.documentElement.classList.toggle('dark-mode', dark);
   // show the mode you would switch to
-  darkToggle.textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
+  darkToggle.textContent = dark ? '☀️' : '🌙';
 }
 
 // Check if the user has a saved preference
