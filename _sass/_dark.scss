@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Dark mode fixes for the top bar, the career timeline and the CV page
+   (body.dark-mode is toggled by assets/js/dark-mode.js)
+   ========================================================================== */
+
+$dk-bg: #1e1e1e;      // page background in dark mode (see main.scss)
+$dk-panel: #2a2a2a;   // cards and panels
+$dk-line: #4a4a4a;
+$dk-text: #e0e0e0;
+$dk-muted: #a8a8a8;
+
+body.dark-mode {
+
+  // ---- top bar: the theme paints the inner bar and the menu white ----
+  .masthead,
+  .masthead__inner-wrap,
+  .greedy-nav,
+  .greedy-nav .hidden-links {
+    background: #2b2b2b;
+  }
+  .masthead { border-bottom-color: $dk-line; }
+  .masthead__menu-item a,
+  .greedy-nav a { color: $dk-text; }
+  .masthead__menu-item a:hover,
+  .greedy-nav a:hover { color: #e67e22; }
+  .greedy-nav .hidden-links { border-color: $dk-line; }
+  .greedy-nav .hidden-links::before { border-color: $dk-line transparent; }
+  .greedy-nav .hidden-links::after { border-color: #2b2b2b transparent; }
+
+  // ---- career timeline ----
+  .tl {
+    &::before { background: $dk-line; }
+    &::after { border-left-color: $dk-line; }
+  }
+  .tl__end { color: $dk-muted; }
+  // dark card with a faint tint of the entry's colour, light text
+  .tl__card {
+    background: $dk-panel;
+    background: color-mix(in srgb, var(--c) 14%, #{$dk-panel});
+    color: $dk-text;
+    small { color: $dk-muted; }
+  }
+  .tl__dot { border-color: $dk-bg; }
+  // logos are drawn for light backgrounds: give them a small light tile
+  .tl__logo img {
+    padding: 3px 5px;
+    border-radius: 4px;
+    background: #f4f4f4;
+  }
+
+  // ---- CV page ----
+  .cv__entry { border-bottom-color: #333; }
+  .cv__date, .cv__place, .cv__sublabel { color: $dk-muted; }
+  .cv__stat { background: $dk-panel; }
+  a.cv__stat:hover { background: #3a3a3a; }
+  .cv__stat span { color: $dk-muted; }
+  .cv__card { border-color: #3a3a3a; border-top-color: #e67e22; background: $dk-panel; }
+  .cv__tags li {
+    border-color: rgba(230, 126, 34, 0.45);
+    background: rgba(230, 126, 34, 0.12);
+  }
+}
