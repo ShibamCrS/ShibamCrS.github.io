@@ -396,9 +396,8 @@ $tl-line: #c8ccd0;
   .tl--orange { --c: #e67e22; --f: #fdf2e9; }
   .tl--gray   { --c: #95a5a6; --f: #f4f6f6; }
 
-  // ---------- narrow content column: vertical, newest first ----------
-  // (phones, and laptops where the sidebar squeezes the content column)
-  @media (max-width: 700px), (min-width: 925px) and (max-width: 1279px) {
+  // ---------- phones: vertical, newest first ----------
+  @media (max-width: 700px) {
     display: flex;
     flex-direction: column-reverse;
     padding: 0 0 0 1.6em;

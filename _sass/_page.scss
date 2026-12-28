@@ -12,7 +12,7 @@
   animation-delay: 0.35s;
 
   @include breakpoint($x-large) {
-    max-width: $x-large;
+    max-width: 1440px; // was $x-large (1280px): use more of large screens
   }
 }
 
@@ -20,7 +20,7 @@
   @include breakpoint($large) {
     @include span(10 of 12 last);
     @include prefix(0.5 of 12);
-    @include suffix(2 of 12);
+    // no right suffix: it reserved space for a right sidebar this site doesn't use
   }
 
   .page__inner-wrap {
