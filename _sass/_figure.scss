@@ -1,0 +1,68 @@
+/* ==========================================================================
+   Homepage cryptanalysis figure (_includes/cryptanalysis-figure.html)
+   ========================================================================== */
+
+.cfig {
+  --ink: #3d4144;
+  --e-fill: #e6dcf0;
+  --e-stroke: #9a7fb8;
+  --f-fill: #f9d3d3;
+  --f-stroke: #d46a6a;
+  --bubble: #ffffff;
+
+  max-width: 560px;
+  margin: 1.5em 0;
+  color: var(--ink);
+
+  svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+  .cfig__line,
+  .cfig__brace,
+  .cfig__xor {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+  }
+  .cfig__brace { stroke-width: 1.1; }
+  .cfig__ink-fill { fill: currentColor; }
+
+  .cfig__bubble {
+    fill: var(--bubble);
+    stroke: currentColor;
+    stroke-width: 1.2;
+    stroke-linejoin: round;
+  }
+
+  .cfig__box, .cfig__bubble { filter: drop-shadow(1px 2px 1.5px rgba(0, 0, 0, 0.22)); }
+  .cfig__box { stroke-width: 1.5; }
+  .cfig__box--e { fill: var(--e-fill); stroke: var(--e-stroke); }
+  .cfig__box--f { fill: var(--f-fill); stroke: var(--f-stroke); }
+
+  text { fill: currentColor; }
+  .cfig__sans { font: 500 27px $sans-serif; }
+  .cfig__math {
+    font-family: "Latin Modern Math", "STIX Two Math", "Cambria Math", "Noto Sans Math", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 24px;
+  }
+  .cfig__big { font-size: 30px; }
+  .cfig__small { font-size: 19px; font-style: normal; }
+  .cfig__sup { font-size: 17px; font-style: normal; }
+  .cfig__label {
+    font-family: "Latin Modern Roman", "STIX Two Text", "Times New Roman", serif;
+    font-style: italic;
+    font-size: 21px;
+  }
+}
+
+body.dark-mode .cfig {
+  --ink: #dcdcdc;
+  --e-fill: #3a2f47;
+  --e-stroke: #b79ad6;
+  --f-fill: #4a2b2e;
+  --f-stroke: #e08585;
+  --bubble: #2a2a2a;
+
+  .cfig__box, .cfig__bubble { filter: drop-shadow(1px 2px 2px rgba(0, 0, 0, 0.6)); }
+}

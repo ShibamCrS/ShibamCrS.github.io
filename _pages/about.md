@@ -21,4 +21,4 @@ redirect_from:
 ## Research Interests
 My research focuses on the design and cryptanalysis of cryptographic algorithms and related areas. I am also interested in the security analysis of cryptographic implementations and the practical aspects of cryptanalysis.
 
-![Overview Of Cryptanalysis](/images/cryptanalysis.png){: .overview-figure width="512px"}
+{% include cryptanalysis-figure.html %}
