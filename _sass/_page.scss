@@ -11,9 +11,7 @@
   animation: intro 0.3s both;
   animation-delay: 0.35s;
 
-  @include breakpoint($x-large) {
-    max-width: 1440px; // was $x-large (1280px): use more of large screens
-  }
+  max-width: none; // full width (the theme capped this at $x-large = 1280px)
 }
 
 .page {
