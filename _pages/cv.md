@@ -21,6 +21,73 @@ redirect_from:
 Assistant Professor in the <a href="https://cse.iith.ac.in/">Department of Computer Science and Engineering</a>, <a href="https://www.iith.ac.in/">IIT Hyderabad</a>. My research focuses on the design and cryptanalysis of cryptographic algorithms, the security analysis of cryptographic implementations, and the practical aspects of cryptanalysis.
 </p>
 
+<h2 class="cv__section"><i class="fas fa-stream"></i>At a Glance</h2>
+<div class="tl">
+  <div class="tl__item tl--purple" style="--d:4">
+    <div class="tl__top">
+      <div class="tl__logo"><span class="tl__mono">PU</span></div>
+      <div class="tl__card"><em class="tl__badge">M.Sc.</em><b>M.Sc.</b><span>Mathematics</span><small>Presidency U, Kolkata</small></div>
+      <div class="tl__stem"></div>
+    </div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom"><div class="tl__year">2015–2017</div></div>
+  </div>
+  <div class="tl__item tl--green" style="--d:3">
+    <div class="tl__top">
+      <div class="tl__logo"><span class="tl__mono">ISI</span></div>
+      <div class="tl__card"><em class="tl__badge">M.Tech</em><b>M.Tech</b><span>Cryptology and Security</span><small>ISI, Kolkata</small></div>
+      <div class="tl__stem"></div>
+    </div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom"><div class="tl__year">2018–2020</div></div>
+  </div>
+  <div class="tl__item tl__item--below tl--gray" style="--d:5">
+    <div class="tl__top"></div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom">
+      <div class="tl__stem"></div>
+      <div class="tl__card"><b>Research Intern</b><span>Inria Paris, France</span><small>Jan 2020 – Jul 2020</small></div>
+    </div>
+  </div>
+  <div class="tl__item tl--blue" style="--d:2">
+    <div class="tl__top">
+      <div class="tl__logo"><span class="tl__mono">UoH</span></div>
+      <div class="tl__card"><em class="tl__badge">Ph.D.</em><b>Ph.D.</b><span>Computer Science</span><small>U Haifa, Israel</small></div>
+      <div class="tl__stem"></div>
+    </div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom"><div class="tl__year">2020–2024</div></div>
+  </div>
+  <div class="tl__item tl__item--below tl--gray" style="--d:5">
+    <div class="tl__top"></div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom">
+      <div class="tl__stem"></div>
+      <div class="tl__card"><b>Research Intern</b><span>Ethereum Foundation</span><small>Oct 2024 – Dec 2024</small></div>
+    </div>
+  </div>
+  <div class="tl__item tl--red" style="--d:1">
+    <div class="tl__top">
+      <div class="tl__logo"><img src="/images/logos/inria.png" alt="Inria"></div>
+      <div class="tl__card"><em class="tl__badge">PostDoc</em><b>PostDoc</b><span>Researcher</span><small>Inria Paris, France</small></div>
+      <div class="tl__stem"></div>
+    </div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom"><div class="tl__year">2025–2026</div></div>
+  </div>
+  <div class="tl__item tl--orange" style="--d:0">
+    <div class="tl__top">
+      <div class="tl__logo"><img src="/images/logos/iith.png" alt="IIT Hyderabad"></div>
+      <div class="tl__card"><em class="tl__badge">Current</em><b>Asst. Prof.</b><span>Computer Science &amp; Eng.</span><small>IIT Hyderabad, India</small></div>
+      <div class="tl__stem"></div>
+    </div>
+    <div class="tl__dot"></div>
+    <div class="tl__bottom"><div class="tl__year">2026–</div></div>
+  </div>
+  <span class="tl__end tl__end--past">Past</span>
+  <span class="tl__end tl__end--now">Present</span>
+</div>
+
 <h2 class="cv__section"><i class="fas fa-lightbulb"></i>Research Interests</h2>
 <ul class="cv__tags">
   <li>Design and Cryptanalysis of Cryptographic Algorithms</li>

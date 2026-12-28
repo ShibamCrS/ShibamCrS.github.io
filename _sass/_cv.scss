@@ -205,3 +205,222 @@ $cv-venue: #52adc8;
     li { margin: 0.15em 0; }
   }
 }
+
+/* ==========================================================================
+   "At a glance" timeline on the CV page (horizontal on wide screens,
+   vertical on phones). Entries are in chronological order in the HTML.
+   ========================================================================== */
+
+$tl-top: 190px;       // height of the area above the axis
+$tl-axis: 18px;       // height of the axis row
+$tl-line: #c8ccd0;
+
+.tl {
+  position: relative;
+  display: grid;
+  // main entries get 2fr, internships (between them) 1fr
+  grid-template-columns: 2fr 2fr 1fr 2fr 1fr 2fr 2fr;
+  margin: 1em 0 1.5em;
+  padding: 0 2.2em 1em;
+  font-size: 0.8em;
+
+  // the horizontal axis with arrow heads at both ends
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0.6em;
+    right: 0.6em;
+    top: $tl-top + $tl-axis / 2 - 2px;
+    height: 4px;
+    border-radius: 2px;
+    background: $tl-line;
+  }
+  &::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: $tl-top + $tl-axis / 2 - 7px;
+    border: 7px solid transparent;
+    border-left: 10px solid $tl-line;
+    border-right: 0;
+  }
+
+  &__end {
+    position: absolute;
+    top: $tl-top + $tl-axis + 4px;
+    color: $gray;
+    font-size: 0.85em;
+    &--past { left: 0; }
+    &--now { right: 0; }
+  }
+
+  &__item {
+    --c: #{$gray};
+    --f: #{$lighter-gray};
+    display: grid;
+    grid-template-rows: $tl-top $tl-axis auto;
+    justify-items: center;
+    min-width: 0;
+    padding: 0 3px;
+    animation: tl-in 0.5s ease both;
+    animation-delay: calc(var(--d, 0) * 0.25s);
+  }
+
+  &__top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    height: 52px;
+    margin-bottom: 0.7em;
+
+    img { max-height: 52px; max-width: 110px; }
+  }
+
+  &__mono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 2px solid var(--c);
+    border-radius: 50%;
+    color: var(--c);
+    font-size: 0.85em;
+    font-weight: bold;
+    letter-spacing: 0.03em;
+  }
+
+  &__card {
+    position: relative;
+    width: 100%;
+    max-width: 10.5em;
+    padding: 0.55em 0.4em 0.5em;
+    border: 2px solid var(--c);
+    border-radius: 6px;
+    background: var(--f);
+    text-align: center;
+    line-height: 1.25;
+
+    b { display: block; font-size: 1.15em; }
+    span { display: block; font-size: 0.85em; }
+    small { display: block; color: $gray; font-size: 0.75em; margin-top: 0.15em; }
+  }
+
+  &__badge {
+    font-style: normal;
+    position: absolute;
+    top: -0.75em;
+    right: -2px;
+    padding: 0.1em 0.4em;
+    border-radius: 3px;
+    background: var(--c);
+    color: #fff;
+    font-size: 0.6em;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  &__stem {
+    flex: 1;
+    width: 2px;
+    min-height: 12px;
+    background: var(--c);
+  }
+
+  &__dot {
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    width: 16px;
+    height: 16px;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background: var(--c);
+    box-shadow: 0 0 0 1px var(--c);
+  }
+
+  &__year {
+    margin-top: 0.35em;
+    color: var(--c);
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  // internships hang below the axis
+  &__item--below &__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 1px;          // let the card overflow into the neighbouring columns
+    overflow: visible;
+  }
+  &__item--below &__stem { flex: none; height: 2.6em; }
+  &__item--below &__card {
+    flex: none;
+    width: 10em;
+    max-width: none;
+    border-width: 1px;
+    border-radius: 5px;
+  }
+
+  // colours (as in the slide)
+  .tl--purple { --c: #8e44ad; --f: #f4ecf7; }
+  .tl--green  { --c: #27ae60; --f: #eafaf1; }
+  .tl--blue   { --c: #2e86c1; --f: #ebf5fb; }
+  .tl--red    { --c: #c0392b; --f: #fdedec; }
+  .tl--orange { --c: #e67e22; --f: #fdf2e9; }
+  .tl--gray   { --c: #95a5a6; --f: #f4f6f6; }
+
+  // ---------- narrow content column: vertical, newest first ----------
+  // (phones, and laptops where the sidebar squeezes the content column)
+  @media (max-width: 700px), (min-width: 925px) and (max-width: 1279px) {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 0 0 0 1.6em;
+    font-size: 0.9em;
+
+    &::before { left: 0.45em; right: auto; top: 0; bottom: 0; width: 3px; height: auto; }
+    &::after, &__end, &__logo, &__stem, &__badge { display: none; }
+
+    &__item {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      margin: 0.5em 0;
+    }
+
+    &__top, &__item--below &__bottom { display: block; width: auto; }
+    &__item--below &__top { display: none; }
+    &__bottom { order: -1; }
+
+    &__dot { position: absolute; left: -1.6em; top: 0.7em; }
+
+    &__card, &__item--below &__card {
+      width: auto;
+      max-width: none;
+      text-align: left;
+      padding: 0.5em 0.8em;
+      b, span, small { display: inline; }
+      span::before, small::before { content: " · "; }
+    }
+
+    &__year { margin: 0 0 0.2em; }
+  }
+}
+
+@keyframes tl-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tl__item { animation: none; }
+}
