@@ -18,7 +18,7 @@ redirect_from:
 **M.Tech.** I received my **M.Tech.** in Cryptology and Security from the [Indian Statistical Institute (ISI), Kolkata](https://www.isical.ac.in/). I completed my master's thesis as a research intern at [Inria, Paris](https://www.rocq.inria.fr/secret/index-en.html), under the guidance of [Anne Canteaut](https://www.rocq.inria.fr/secret/Anne.Canteaut/English/) and [Léo Perrin](https://who.paris.inria.fr/Leo.Perrin/).
 - Master's Dissertation: [On the QIC of quadratic APN functions](https://inria.hal.science/hal-03135737/)
 
-![Overview Of Cryptanalysis](/images/cryptanalysis.png){: width="512px"}
-
 ## Research Interests
 My research focuses on the design and cryptanalysis of cryptographic algorithms and related areas. I am also interested in the security analysis of cryptographic implementations and the practical aspects of cryptanalysis.
+
+![Overview Of Cryptanalysis](/images/cryptanalysis.png){: .overview-figure width="512px"}

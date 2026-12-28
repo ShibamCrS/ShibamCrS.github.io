@@ -63,6 +63,13 @@ body.dark-mode {
     background: #f4f4f4;
   }
 
+  // ---- homepage cryptanalysis figure (black-on-white PNG) ----
+  // invert lightness but keep hues: white -> the page background (#1e1e1e),
+  // black lines and text -> light, purple/pink boxes stay purple/pink
+  .overview-figure {
+    filter: invert(0.88) hue-rotate(180deg);
+  }
+
   // ---- CV page ----
   .cv__entry { border-bottom-color: #333; }
   .cv__date, .cv__place, .cv__sublabel { color: $dk-muted; }
