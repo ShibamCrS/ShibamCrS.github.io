@@ -25,7 +25,7 @@ Assistant Professor in the <a href="https://cse.iith.ac.in/">Department of Compu
 <div class="tl">
   <div class="tl__item tl--purple" style="--d:4">
     <div class="tl__top">
-      <div class="tl__logo"><span class="tl__mono">PU</span></div>
+      <div class="tl__logo"><img src="/images/logos/presidency.png" alt="Presidency University"></div>
       <div class="tl__card"><em class="tl__badge">M.Sc.</em><b>M.Sc.</b><span>Mathematics</span><small>Presidency U, Kolkata</small></div>
       <div class="tl__stem"></div>
     </div>
@@ -34,7 +34,7 @@ Assistant Professor in the <a href="https://cse.iith.ac.in/">Department of Compu
   </div>
   <div class="tl__item tl--green" style="--d:3">
     <div class="tl__top">
-      <div class="tl__logo"><span class="tl__mono">ISI</span></div>
+      <div class="tl__logo"><img src="/images/logos/isi.png" alt="Indian Statistical Institute"></div>
       <div class="tl__card"><em class="tl__badge">M.Tech</em><b>M.Tech</b><span>Cryptology and Security</span><small>ISI, Kolkata</small></div>
       <div class="tl__stem"></div>
     </div>
@@ -51,7 +51,7 @@ Assistant Professor in the <a href="https://cse.iith.ac.in/">Department of Compu
   </div>
   <div class="tl__item tl--blue" style="--d:2">
     <div class="tl__top">
-      <div class="tl__logo"><span class="tl__mono">UoH</span></div>
+      <div class="tl__logo"><img src="/images/logos/haifa.png" alt="University of Haifa"></div>
       <div class="tl__card"><em class="tl__badge">Ph.D.</em><b>Ph.D.</b><span>Computer Science</span><small>U Haifa, Israel</small></div>
       <div class="tl__stem"></div>
     </div>
