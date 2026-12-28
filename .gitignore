@@ -29,3 +29,7 @@ cv/*.log
 cv/*.out
 cv/*.synctex.gz
 cv/cv.pdf
+
+# Local Ruby gems and bundler settings (make install)
+vendor/
+.bundle/
