@@ -14,7 +14,7 @@ redirect_from:
 <div class="cv">
 
 <div class="cv__top">
-  <a class="cv__pdf" href="/files/cv.pdf"><i class="fas fa-file-pdf"></i> Download PDF</a>
+  <a class="cv__pdf" href="/files/cv.pdf?v={{ site.time | date: '%s' }}"><i class="fas fa-file-pdf"></i> Download PDF</a>
 </div>
 
 <p class="cv__summary">
@@ -30,7 +30,7 @@ Assistant Professor in the <a href="https://cse.iith.ac.in/">Department of Compu
   <li>Lightweight Cryptography</li>
 </ul>
 
-<h2 class="cv__section"><i class="fas fa-briefcase"></i>Research Experience</h2>
+<h2 class="cv__section"><i class="fas fa-briefcase"></i>Work Experience</h2>
 
 <div class="cv__entry">
   <div class="cv__date">2026 – Present</div>
