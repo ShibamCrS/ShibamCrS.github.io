@@ -1,13 +1,10 @@
 ---
 permalink: /
-title: "Hi! I'm Shibam"
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-
-<span style="color:red">Welcome To My Homepage.</span>
 
 {% include timeline.html %}
 
