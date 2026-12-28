@@ -12,9 +12,13 @@ layout: compress
   </head>
 
   <body>
+    {% comment %}
+      Dark mode is the default; apply it before the page is drawn (no white flash).
+      Visitors who choose light mode get it remembered (see assets/js/dark-mode.js).
+      No // comments inside this script: the compress layout joins lines in
+      production builds, which would comment out the code that follows.
+    {% endcomment %}
     <script>
-      // Dark mode is the default; apply it before the page is drawn (no white flash).
-      // Visitors who choose light mode get it remembered (see assets/js/dark-mode.js).
       if (localStorage.getItem('theme') !== 'light') {
         document.body.classList.add('dark-mode');
         document.documentElement.classList.add('dark-mode');
