@@ -1,7 +1,7 @@
 <!-- Overview of a key-recovery attack, drawn as SVG (styles in _sass/_figure.scss).
      Recreates images/cryptanalysis.png; colours follow light/dark mode. -->
 <figure class="cfig">
-<svg viewBox="0 0 610 235" role="img" aria-labelledby="cfig-title">
+<svg viewBox="0 0 610 245" role="img" aria-labelledby="cfig-title">
   <title id="cfig-title">Overview of cryptanalysis: plaintext P goes through E, a distinguisher, giving X; key recovery inverts F to reach the ciphertext C, which is P encrypted and XORed with key K.</title>
   <defs>
     <marker id="cfig-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -48,7 +48,7 @@
   <line class="cfig__line" x1="503" y1="131" x2="545" y2="131" marker-end="url(#cfig-arrow)"/>
   <text x="560" y="139" class="cfig__sans" text-anchor="middle">C</text>
 
-  <!-- key-recovery feedback: from the output back under F^-1 -->
-  <path class="cfig__line" d="M480,160 Q420,228 326,196" marker-end="url(#cfig-arrow)"/>
+  <!-- key-recovery feedback: from the output back under F^-1, up towards X -->
+  <path class="cfig__line" d="M480,160 Q395,248 278,166" marker-end="url(#cfig-arrow)"/>
 </svg>
 </figure>
