@@ -5,8 +5,8 @@ author_profile: true
 ---
 
 ## IIT Hyderabad
-1. CS1010: Discrete Maths for Computer Science
-2. CS6160: Cryptology
+1. CS1010: Discrete Maths for Computer Science, July–December 2026
+2. CS6160: Cryptology, July–December 2026
 
 ## University of Haifa
 **Teaching Assistant**, 2022–2024
