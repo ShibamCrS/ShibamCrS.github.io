@@ -41,6 +41,26 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+// Dark mode toggle: right-hand corner of the top bar
+.masthead__inner-wrap { position: relative; }
+.masthead .greedy-nav { margin-right: 2.6em; } // keep links clear of the toggle
+
+#dark-mode-toggle {
+  position: absolute;
+  top: 50%;
+  right: 1em;
+  transform: translateY(-50%);
+  padding: 0.2em 0.35em;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 1.15em;
+  line-height: 1;
+  cursor: pointer;
+
+  &:hover { background: rgba(127, 127, 127, 0.15); }
+}
+
 // Dark mode styles
 body.dark-mode {
   background-color: #1e1e1e;
