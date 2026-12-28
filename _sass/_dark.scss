@@ -32,7 +32,7 @@ body.dark-mode {
   .author__urls, .author__urls a, .author__content { color: $dk-text; }
   .author__urls-wrapper .btn { background: $dk-panel; color: $dk-text; border-color: $dk-line; }
   // on small screens the sidebar links open as a dropdown panel
-  @media (max-width: 924px) {
+  @media (max-width: 719px) {
     .author__urls { background: $dk-bar; border-color: $dk-line; }
   }
 

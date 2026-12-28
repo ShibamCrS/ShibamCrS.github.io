@@ -32,3 +32,13 @@ $accent: #e67e22;
 .masthead__menu-item a:hover {
   color: $accent;
 }
+
+// Sidebar "Follow" dropdown (narrow screens): the theme gives it z-index -1,
+// and the sidebar's transform puts it in its own stacking layer, so the
+// timeline cards and logos were drawn on top of it. Lift the whole sidebar.
+.sidebar { position: relative; z-index: 20; }
+.author__urls-wrapper { position: relative; z-index: 20; }
+.author__urls { z-index: 20; }
+
+// keep the top bar and its "more" menu above the lifted sidebar
+.masthead { z-index: 30; } // the theme pins it with position: fixed, z-index 20
