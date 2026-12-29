@@ -1,0 +1,24 @@
+# Students shown on the Students page (_pages/students.md).
+# degree: phd | mtech | btech        status: ongoing | graduated
+# url is optional (personal website). List each group newest first.
+
+- name: Manoj Kumar V K
+  degree: phd
+  start: July 2026
+  status: ongoing
+  url: https://vkmanojk.github.io/
+
+- name: Shivaditya Bhattacharya
+  degree: mtech
+  start: December 2026
+  status: ongoing
+
+- name: Saswata Mishra
+  degree: mtech
+  start: July 2026
+  status: ongoing
+
+- name: Ankit Agrawal
+  degree: mtech
+  start: July 2026
+  status: ongoing

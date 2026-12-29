@@ -42,3 +42,34 @@ $accent: #e67e22;
 
 // keep the top bar and its "more" menu above the lifted sidebar
 .masthead { z-index: 30; } // the theme pins it with position: fixed, z-index 20
+
+// Students page
+.students {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.3em 0.8em;
+    padding: 0.55em 0;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+  }
+  li:last-child { border-bottom: 0; }
+
+  &__name { font-weight: bold; }
+  &__meta { color: $gray; font-size: 0.85em; }
+  &__status {
+    margin-left: auto;
+    padding: 0.05em 0.6em;
+    border-radius: 1em;
+    font-size: 0.72em;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  &__status--ongoing { color: $accent; border: 1px solid $accent; }
+  &__status--graduated { color: #27ae60; border: 1px solid #27ae60; }
+}
