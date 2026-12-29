@@ -1,6 +1,6 @@
 ---
 permalink: /students/
-title: "Students"
+title: "Welcome to the CryptoVyuha Lab"
 author_profile: true
 ---
 
